@@ -1,0 +1,80 @@
+name: Build Modrinth packs
+
+# Builds one .mrpack per preset from universal.json + presets.json.
+# Every run uploads the packs as a workflow artifact; when modpack_version
+# changes they are also attached to a GitHub release "mrpack-<version>".
+# (Not a "v1.2.3" tag: the installer loads the manifest via jsDelivr @latest,
+# which would start following version-like tags.)
+
+on:
+  push:
+    branches: [ immersive ]
+    paths:
+      - "universal.json"
+      - "presets.json"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mrpack-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mrpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pack files only
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /universal.json
+            /presets.json
+            /scripts/
+            /config/
+            /options.txt
+            /servers.dat
+            /resourcepacks/
+            /shaderpacks/
+
+      - name: Check for version change
+        id: version
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          NEW=$(python3 -c "import json;print(json.load(open('universal.json'))['modpack_version'])")
+          OLD=""
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            OLD=$(curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/$BEFORE/universal.json" \
+              | python3 -c "import json,sys;print(json.load(sys.stdin)['modpack_version'])" || true)
+          fi
+          echo "version=$NEW" >> "$GITHUB_OUTPUT"
+          if [ -n "$OLD" ] && [ "$OLD" != "$NEW" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+          echo "Version: '$OLD' -> '$NEW'"
+
+      - name: Build packs
+        run: |
+          python3 scripts/build_mrpack.py mrpack
+          cat mrpack/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mrpack-${{ steps.version.outputs.version }}
+          path: mrpack/*.mrpack
+          if-no-files-found: error
+
+      - name: Attach to release (version changes only)
+        if: steps.version.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: mrpack-${{ steps.version.outputs.version }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" mrpack/*.mrpack --clobber
+          else
+            gh release create "$TAG" mrpack/*.mrpack --target "${{ github.sha }}" --latest=false \
+              --title "Modrinth packs ${{ steps.version.outputs.version }}" --notes-file mrpack/summary.md
+          fi
