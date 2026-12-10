@@ -1494,23 +1494,6 @@
       ]
     },
     {
-      "id": "w-horizon",
-      "name": "WynnHorizon",
-      "description": "Adjusted LODs for Wynncraft",
-      "source": "modrinth",
-      "location": "wynnhorizon",
-      "version": "0.1.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "RENDER DISTANCE",
-      "authors": [
-        {
-          "name": "dashless",
-          "link": "https://modrinth.com/user/dashless"
-        }
-      ]
-    },
-    {
       "id": "wynntils",
       "name": "Wynntils",
       "description": "Quality of life features for Wynncraft",
