@@ -1,0 +1,61 @@
+name: Update changelog
+
+# When modpack_version in universal.json changes, add a changelog.json entry
+# (see scripts/update_changelog.py). Edit the entry afterwards if you want a
+# custom title.
+
+on:
+  push:
+    branches: [ immersive ]
+    paths:
+      - "universal.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: changelog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (full history, no file contents up front)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /universal.json
+            /changelog.json
+            /scripts/
+
+      - name: Add entry, commit and push (retries if branch moved)
+        env:
+          BEFORE: ${{ github.event.before }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "refs/heads/$BRANCH"
+            git reset --hard FETCH_HEAD
+            python3 scripts/update_changelog.py "$BEFORE"
+
+            if git diff --quiet -- changelog.json; then
+              echo "Nothing to add."
+              exit 0
+            fi
+
+            git add changelog.json
+            git commit -m "chore: update changelog [skip ci]"
+            if git push origin "HEAD:refs/heads/$BRANCH"; then
+              exit 0
+            fi
+            echo "Push rejected (branch moved), retrying in 15s..."
+            sleep 15
+          done
+          exit 1
