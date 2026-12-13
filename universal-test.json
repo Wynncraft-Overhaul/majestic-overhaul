@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "modpack_version": "5.2.2",
-  "minecraft_version": "1.21.11",
+  "modpack_version": "6.0.0",
+  "minecraft_version": "26.4",
   "name": "Majestic Overhaul",
   "subtitle": "Universal Modpack",
   "description": "A complete overhaul experience for Wynncraft with customizable features",
@@ -12,22 +12,20 @@
   "category": "gameplay",
   "loader": {
     "type": "fabric",
-    "version": "0.19.3",
-    "minecraft_version": "1.21.11"
+    "version": "0.20.1",
+    "minecraft_version": "26.4"
   },
-  
   "max_mem": 8128,
   "min_mem": 1024,
   "java_args": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M",
-  
   "mods": [
     {
       "id": "3dskinlayers",
       "name": "3D Skin Layers",
       "description": "3D player skins",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/zV5r3pPn/versions/xm69SB7D/skinlayers3d-fabric-1.10.1-mc1.21.11.jar",
-      "version": "1.10.1",
+      "source": "modrinth",
+      "location": "3dskinlayers",
+      "version": "1.12.0",
       "optional": true,
       "default_enabled": false,
       "category": "PLAYER",
@@ -42,9 +40,9 @@
       "id": "ambientsounds",
       "name": "Ambient Sounds",
       "description": "Adds immersive ambient sound",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/fM515JnW/versions/iYzwKdCI/AmbientSounds_FABRIC_v6.3.3_mc1.21.11.jar",
-      "version": "6.3.3",
+      "source": "modrinth",
+      "location": "ambientsounds",
+      "version": "6.3.12",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -55,13 +53,13 @@
         }
       ]
     },
-        {
+    {
       "id": "atmos",
       "name": "Atmosfera",
       "description": "ambient sound system with customizable, atmospheric sound",
       "source": "modrinth",
       "location": "atmosfera",
-      "version": "2.5.5+mc1.21.11",
+      "version": "2.7.6+mc26.4",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -78,7 +76,7 @@
       "description": "An API for modern Minecraft architectures",
       "source": "modrinth",
       "location": "architectury-api",
-      "version": "19.0.1+fabric",
+      "version": "23.1.2+fabric",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -90,29 +88,12 @@
       ]
     },
     {
-      "id": "barriers-dont-block-rain",
-      "name": "Barrier's Don't Block Rain",
-      "description": "Makes barriers not block rain effects",
-      "source": "modrinth",
-      "location": "barriers-dont-block-rain",
-      "version": "1.0.6",
-      "optional": true,
-      "default_enabled": false,
-      "category": "IMMERSIVE",
-      "authors": [
-        {
-          "name": "commander",
-          "link": "https://modrinth.com/user/commander"
-        }
-      ]
-    },
-    {
       "id": "bettergrassify",
       "name": "Better Grassify",
       "description": "OptiFine's Fancy and Fast better grass",
       "source": "modrinth",
       "location": "bettergrassify",
-      "version": "1.8.3+fabric.1.21.11",
+      "version": "1.8.8+fabric.26.3",
       "optional": true,
       "default_enabled": false,
       "category": "IMMERSIVE",
@@ -129,7 +110,7 @@
       "description": "Beautiful clouds in touch with the vanilla style",
       "source": "modrinth",
       "location": "better-clouds",
-      "version": "1.11.3+1.21.11-fabric-a",
+      "version": "1.16.0-beta.3",
       "optional": true,
       "default_enabled": false,
       "category": "IMMERSIVE",
@@ -141,29 +122,12 @@
       ]
     },
     {
-      "id": "betterf3",
-      "name": "BetterF3",
-      "description": "Improves the F3 debug screen",
-      "source": "modrinth",
-      "location": "betterf3",
-      "version": "17.0.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "OPTIONS",
-      "authors": [
-        {
-          "name": "TreyRuffy",
-          "link": "https://modrinth.com/user/TreyRuffy"
-        }
-      ]
-    },
-    {
       "id": "bobby",
       "name": "Bobby",
       "description": "Increase render distance past the server cap",
       "source": "modrinth",
       "location": "bobby",
-      "version": "5.2.11+mc1.21.11",
+      "version": "5.2.18+mc26.4",
       "optional": true,
       "default_enabled": false,
       "category": "RENDER DISTANCE",
@@ -178,9 +142,9 @@
       "id": "badoptimizations",
       "name": "Bad Optimizations",
       "description": "Optimization mod that focuses on things other than rendering",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Q3Dusz2j/BadOptimizations-2.4.1-1.21.11.jar",
-      "version": "2.4.1",
+      "source": "modrinth",
+      "location": "badoptimizations",
+      "version": "3.0.2",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -197,7 +161,7 @@
       "description": "Chunk loading optimization mod",
       "source": "modrinth",
       "location": "c2me-fabric",
-      "version": "0.3.6.0.0",
+      "version": "0.4.2-alpha.0.159+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -209,63 +173,12 @@
       ]
     },
     {
-      "id": "capes",
-      "name": "Capes",
-      "description": "Adds custom capes",
-      "source": "modrinth",
-      "location": "capes",
-      "version": "1.5.10+1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "PLAYER",
-      "authors": [
-        {
-          "name": "caelthecolher",
-          "link": "https://modrinth.com/user/caelthecolher"
-        }
-      ]
-    },
-    {
-      "id": "chatanimation",
-      "name": "Chat Animation",
-      "description": "Adds an animation to chat messages",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/DnNYdJsx/versions/MdhlSl4K/chatanimation-fabric-1.21.11-1.1.3.jar",
-      "version": "1.1.3",
-      "optional": true,
-      "default_enabled": false,
-      "category": "ANIMATIONS",
-      "authors": [
-        {
-          "name": "Ezzenix",
-          "link": "https://modrinth.com/user/Ezzenix"
-        }
-      ]
-    },
-    {
-      "id": "cicada",
-      "name": "CICADA",
-      "description": "Development Aid",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/IwCkru1D/versions/CqAskfnS/cicada-lib-0.14.3%2B1.21.9-1.21.10.jar",
-      "version": "0.14.3+1.21.9-1.21.10",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "enjarai",
-          "link": "https://modrinth.com/user/enjarai"
-        }
-      ]
-    },
-    {
       "id": "cloth-config",
       "name": "Cloth Config API",
       "description": "Configuration API for Fabric mods",
       "source": "modrinth",
       "location": "cloth-config",
-      "version": "21.11.153+fabric",
+      "version": "26.4.173+fabric",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -282,7 +195,7 @@
       "description": "Adds search and filtering to the key bindings menu",
       "source": "modrinth",
       "location": "controlling",
-      "version": "29.0.1",
+      "version": "26.4.3",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIONS",
@@ -299,7 +212,7 @@
       "description": "Prevents your chat from being cleared",
       "source": "modrinth",
       "location": "no-chat-clear",
-      "version": "1.0.0",
+      "version": "1.0.0+26.1",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIONS",
@@ -311,63 +224,12 @@
       ]
     },
     {
-      "id": "cullleaves-fabric",
-      "name": "Cull Leaves",
-      "description": "Optimizes leaf rendering",
-      "source": "ddl",
-      "location": "https://mediafilez.forgecdn.net/files/5441/879/cullleaves-fabric-3.4.0.jar",
-      "version": "4.1.1.1+1.21.11-fabric",
-      "optional": true,
-      "default_enabled": false,
-      "category": "OPTIMIZATION",
-      "authors": [
-        {
-          "name": "motschen",
-          "link": "https://www.curseforge.com/members/motschen"
-        }
-      ]
-    },
-    {
-      "id": "cupboard",
-      "name": "Cupboard",
-      "description": "LIBRARY mod",
-      "source": "ddl",
-      "location": "https://mediafilez.forgecdn.net/files/7404/66/cupboard-fabric-1.21.11-3.1.jar",
-      "version": "3.1",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "someaddon",
-          "link": "https://www.curseforge.com/members/someaddon"
-        }
-      ]
-    },
-    {
-      "id": "continuity",
-      "name": "Continuity",
-      "description": "Connected textures for resource packs",
-      "source": "modrinth",
-      "location": "continuity",
-      "version": "3.0.1-beta.1+1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "MISC",
-      "authors": [
-        {
-          "name": "PepperCode1",
-          "link": "https://modrinth.com/user/PepperCode1"
-        }
-      ]
-    },
-    {
       "id": "creativecore",
       "name": "CreativeCore",
       "description": "Core LIBRARY mod",
       "source": "modrinth",
       "location": "creativecore",
-      "version": "2.14.9",
+      "version": "2.14.25",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -384,7 +246,7 @@
       "description": "Creates ambient sounds for certain blocks during rain",
       "source": "modrinth",
       "location": "coolrain",
-      "version": "1.3.1-1.21.11",
+      "version": "1.4.0-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -401,7 +263,7 @@
       "description": "Fixes vanilla Minecraft bugs",
       "source": "modrinth",
       "location": "debugify",
-      "version": "1.21.11+1.0",
+      "version": "26.4.0.0",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -418,7 +280,7 @@
       "description": "(Incompatbile with VOXY) LODs for Minecraft",
       "source": "modrinth",
       "location": "distanthorizons",
-      "version": "2.4.5-b-1.21.11",
+      "version": "3.4.1-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "RENDER DISTANCE",
@@ -430,29 +292,12 @@
       ]
     },
     {
-      "id": "dynamiccrosshair",
-      "name": "Dynamic Crosshair",
-      "description": "Makes the crosshair change based on what you're looking at",
-      "source": "modrinth",
-      "location": "dynamiccrosshair",
-      "version": "9.11+1.21.11-fabric",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "Crendgrim",
-          "link": "https://modrinth.com/user/Crendgrim"
-        }
-      ]
-    },
-    {
       "id": "entity-model-features",
       "name": "Entity Model Features",
       "description": "Adds features to entity models",
       "source": "modrinth",
       "location": "entity-model-features",
-      "version": "3.0.10-fabric-1.21.11",
+      "version": "3.3.16-fabric-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "MISC",
@@ -469,7 +314,7 @@
       "description": "Adds more features to entity textures",
       "source": "modrinth",
       "location": "entitytexturefeatures",
-      "version": "7.0.13-fabric-1.21.11",
+      "version": "7.2.9-fabric-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "MISC",
@@ -485,8 +330,8 @@
       "name": "Entity Culling",
       "description": "Optimizes entity rendering",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/NNAgCjsB/versions/P9ZiZM7Q/entityculling-fabric-1.9.4-mc1.21.11.jar",
-      "version": "1.9.4",
+      "location": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
+      "version": "1.12.3",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -503,7 +348,7 @@
       "description": "Allows for entity render distance adjustment",
       "source": "modrinth",
       "location": "entity-view-distance",
-      "version": "1.7.1+1.21.11",
+      "version": "1.10.0+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -514,14 +359,13 @@
         }
       ]
     },
-
     {
       "id": "euphoria-patches",
       "name": "Euphoria Patches",
       "description": "Adds extra shader settings",
       "source": "modrinth",
       "location": "euphoria-patches",
-      "version": "1.9.2-r5.8.1-fabric",
+      "version": "1.11.7-r5.10.1-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "SHADERS",
@@ -540,9 +384,9 @@
       "id": "first-person-model",
       "name": "First Person Model",
       "description": "Adds the player model into the first person view",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/H5XMjpHi/versions/wLqaKWSS/firstperson-fabric-2.6.2-mc1.21.11.jar",
-      "version": "2.6.2",
+      "source": "modrinth",
+      "location": "first-person-model",
+      "version": "2.8.0",
       "optional": true,
       "default_enabled": false,
       "category": "ANIMATIONS",
@@ -559,7 +403,7 @@
       "description": "LIBRARY mod for fabric loader",
       "source": "modrinth",
       "location": "fabric-api",
-      "version": "0.141.4+1.21.11",
+      "version": "0.169.4+26.4",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -576,7 +420,7 @@
       "description": "Kotlin language support for Fabric mods",
       "source": "modrinth",
       "location": "fabric-language-kotlin",
-      "version": "1.13.10+kotlin.2.3.20",
+      "version": "1.14.4+kotlin.2.5.0",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -593,7 +437,7 @@
       "description": "Config LIBRARY for mods",
       "source": "modrinth",
       "location": "fzzy-config",
-      "version": "0.7.5+1.21.11",
+      "version": "0.7.7+26.4",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -610,7 +454,7 @@
       "description": "Memory usage optimization mod",
       "source": "modrinth",
       "location": "ferrite-core",
-      "version": "8.0.3-fabric",
+      "version": "9.0.0-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -626,8 +470,8 @@
       "name": "Flashback",
       "description": "Record replays of your gameplay",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/4das1Fjq/versions/DDcDAzpe/Flashback-0.39.1-for-MC1.21.11.jar",
-      "version": "0.39.1",
+      "location": "https://cdn.modrinth.com/data/4das1Fjq/versions/x7BfcoDE/Flashback-0.50.0-for-MC26.4.jar",
+      "version": "0.50.0",
       "optional": true,
       "default_enabled": false,
       "category": "RECORDING",
@@ -644,7 +488,7 @@
       "description": "Port of Forge's config API to Fabric",
       "source": "modrinth",
       "location": "forge-config-api-port",
-      "version": "21.11.1",
+      "version": "26.4.2",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -661,7 +505,7 @@
       "description": "Adds animations to the hotbar to make it more immersive",
       "source": "modrinth",
       "location": "immersive-hotbar",
-      "version": "1.0.4-1.21.9-1.21.11",
+      "version": "1.3.0-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "GUI",
@@ -672,30 +516,13 @@
         }
       ]
     },
-      {
-      "id": "im-ui",
-      "name": "Immersive UI",
-      "description": "Enhance your gameplay experience with animated UI components",
-      "source": "modrinth",
-      "location": "immersive-ui",
-      "version": "0.3.6",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "catboybinary",
-          "link": "https://modrinth.com/user/catboybinary"
-        }
-      ]
-    },
-      {
+    {
       "id": "im-fast",
       "name": "ImmediatelyFast",
       "description": "Speed up immediate mode rendering in Minecraft",
       "source": "modrinth",
       "location": "immediatelyfast",
-      "version": "1.14.2+1.21.11-fabric",
+      "version": "1.18.0+26.4-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -706,13 +533,13 @@
         }
       ]
     },
-          {
+    {
       "id": "ixeris",
       "name": "Ixeris",
       "description": "Buffered raw input and threaded event polling",
       "source": "modrinth",
       "location": "ixeris",
-      "version": "4.1.6+1.21.11-fabric",
+      "version": "4.7.0+26.4-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -729,7 +556,7 @@
       "description": "Port of Iris compatible with Wynncraft core shaders",
       "source": "modrinth",
       "location": "wynniris",
-      "version": "1.3.0+1.21.11-fabric",
+      "version": "1.3.0+26.4-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "SHADERS",
@@ -739,7 +566,9 @@
           "link": "https://modrinth.com/user/LordGonner"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
     {
       "id": "krypton",
@@ -747,7 +576,7 @@
       "description": "Network stack optimization mod",
       "source": "modrinth",
       "location": "krypton",
-      "version": "0.2.10",
+      "version": "0.3.3",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -764,7 +593,7 @@
       "description": "Game logic optimization mod",
       "source": "modrinth",
       "location": "lithium",
-      "version": "mc1.21.11-0.21.4-fabric",
+      "version": "mc26.4-0.27.0-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -774,15 +603,17 @@
           "link": "https://modrinth.com/user/2No2Name"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
-      {
+    {
       "id": "chat-his",
       "name": "Longer Chat History",
       "description": "Makes chat history much longer",
       "source": "modrinth",
       "location": "longer-chat-history",
-      "version": "1.7",
+      "version": "1.9",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIONS",
@@ -794,29 +625,12 @@
       ]
     },
     {
-      "id": "macos-input-fixes",
-      "name": "MacOS Input Fixes",
-      "description": "Fixes input issues on macOS",
-      "source": "modrinth",
-      "location": "macos-input-fixes",
-      "version": "1.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "OPTIONS",
-      "authors": [
-        {
-          "name": "hamarb123",
-          "link": "https://modrinth.com/user/hamarb123"
-        }
-      ]
-    },
-    {
       "id": "midnightlib",
       "name": "MidnightLib",
       "description": "LIBRARY mod",
       "source": "modrinth",
       "location": "midnightlib",
-      "version": "1.9.2+1.21.11-fabric",
+      "version": "1.10.0+26.4-fabric",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -832,8 +646,8 @@
       "name": "ModernFix",
       "description": "Performance optimizations and bug fixes",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/TjSm1wrD/versions/JwSO8JCN/modernfix-5.25.2-build.4.jar",
-      "version": "5.25.2-build.4",
+      "location": "https://cdn.modrinth.com/data/TjSm1wrD/versions/TUEDNfZl/modernfix-5.27.21-build.3.jar",
+      "version": "5.27.21-build.3",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -850,7 +664,7 @@
       "description": "Adds a mod menu to configure mods",
       "source": "modrinth",
       "location": "modmenu",
-      "version": "17.0.0-beta.2",
+      "version": "22.0.0-rc.1",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -867,7 +681,7 @@
       "description": "Increases chat history limit",
       "source": "modrinth",
       "location": "morechathistory",
-      "version": "1.3.1",
+      "version": "2.0.0",
       "optional": true,
       "default_enabled": false,
       "category": "MISC",
@@ -884,7 +698,7 @@
       "description": "Adds more culling optimizations",
       "source": "modrinth",
       "location": "moreculling",
-      "version": "1.6.1",
+      "version": "1.10.0-beta.1",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -900,8 +714,8 @@
       "name": "MRU",
       "description": "API LIBRARY for mods",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/XXzIJdq5/mru-1.0.26%2Bedge%2B1.21.11-fabric.jar",
-      "version": "1.0.26+edge+1.21.11-fabric",
+      "location": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Dy2vA1wR/mru-1.0.46%2B26.4-fabric.jar",
+      "version": "1.0.46+26.4-fabric",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -913,29 +727,12 @@
       ]
     },
     {
-      "id": "no-resource-pack-warnings",
-      "name": "No Resource Pack Warnings",
-      "description": "Removes resource pack warning messages",
-      "source": "modrinth",
-      "location": "no-resource-pack-warnings",
-      "version": "1.4.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "OPTIONS",
-      "authors": [
-        {
-          "name": "Space Walker",
-          "link": "https://modrinth.com/user/Space%20Walker"
-        }
-      ]
-    },
-    {
       "id": "not-enough-animations",
       "name": "Not Enough Animations",
       "description": "Adds more player animations",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/MPCX6s5C/versions/yCHrusjr/notenoughanimations-fabric-1.11.2-mc1.21.11.jar",
-      "version": "1.11.2",
+      "location": "https://cdn.modrinth.com/data/MPCX6s5C/versions/I7yBq24r/notenoughanimations-fabric-1.12.8-mc26.4.jar",
+      "version": "1.12.8",
       "optional": true,
       "default_enabled": false,
       "category": "ANIMATIONS",
@@ -947,81 +744,12 @@
       ]
     },
     {
-      "id": "notifier",
-      "name": "Notifier",
-      "description": "Adds notification system",
-      "source": "ddl",
-      "location": "https://github.com/Wynncraft-Overhaul/notifier/releases/download/1.2.0-1.21.11/notifier-1.2.0-1.21.11.jar",
-      "version": "1.2.0-1.21",
-      "optional": false,
-      "default_enabled": true,
-      "category": "MISC",
-      "authors": [
-        {
-          "name": "commander",
-          "link": "https://modrinth.com/user/commander"
-        }
-      ]
-    },
-    {
-      "id": "owo-lib",
-      "name": "oωo (owo-lib)",
-      "description": "LIBRARY mod",
-      "source": "modrinth",
-      "location": "owo-lib",
-      "version": "0.13.0+1.21.11",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "glisco",
-          "link": "https://modrinth.com/user/glisco"
-        }
-      ]
-    },
-        {
-      "id": "octo",
-      "name": "OctoLib",
-      "description": "Collection of shared code for OctoStudios' mods",
-      "source": "modrinth",
-      "location": "shatterbyte-lib",
-      "version": "0.6.0.8",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "SSKirillSS",
-          "link": "https://modrinth.com/user/SSKirillSS"
-        }
-      ]
-    },
-    {
-      "id": "particle-rain",
-      "name": "Particle Rain",
-      "description": "Enhances rain with particles",
-      "source": "modrinth",
-      "location": "particle-rain",
-      "version": "v4.0.3+1.21.11-fabric",
-      "optional": true,
-      "default_enabled": false,
-      "category": "IMMERSIVE",
-      "authors": [
-        {
-          "name": "PigCart",
-          "link": "https://modrinth.com/user/PigCart"
-        }
-      ],
-      "dependencies": ["yacl"]
-    },
-    {
       "id": "particle-core",
       "name": "Particle Core",
       "description": "Core LIBRARY for particle effects",
       "source": "modrinth",
       "location": "particle-core",
-      "version": "0.3.1+1.21.11",
+      "version": "0.3.3+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -1033,29 +761,12 @@
       ]
     },
     {
-      "id": "particular",
-      "name": "Particular",
-      "description": "Adds water effects",
-      "source": "modrinth",
-      "location": "particular-reforged",
-      "version": "1.3.2",
-      "optional": true,
-      "default_enabled": false,
-      "category": "IMMERSIVE",
-      "authors": [
-        {
-          "name": "Chai",
-          "link": "https://modrinth.com/user/Chai"
-        }
-      ]
-    },
-    {
       "id": "presence-footsteps",
       "name": "Presence Footsteps",
       "description": "Adds realistic footstep sounds",
       "source": "modrinth",
       "location": "presence-footsteps",
-      "version": "1.12.3+1.21.11",
+      "version": "1.15.0+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -1072,7 +783,7 @@
       "description": "Enhances Sodium's options menu",
       "source": "modrinth",
       "location": "reeses-sodium-options",
-      "version": "mc1.21.11-2.0.2+fabric",
+      "version": "mc26.4-2.2.9+fabric",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIONS",
@@ -1082,23 +793,8 @@
           "link": "https://modrinth.com/user/FlashyReese"
         }
       ],
-      "dependencies": ["sodium"]
-    },
-    {
-      "id": "removehud",
-      "name": "HUD Manager",
-      "description": "Adds toggle to hide the HUD",
-      "source": "modrinth",
-      "location": "hud-manager",
-      "version": "3.4.1+mc1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "i5wear",
-          "link": "https://modrinth.com/user/i5wear"
-        }
+      "dependencies": [
+        "sodium"
       ]
     },
     {
@@ -1107,7 +803,7 @@
       "description": "Enhances lighting performance",
       "source": "modrinth",
       "location": "scalablelux",
-      "version": "0.1.6+fabric.c25518a",
+      "version": "0.3.0-alpha.0.10+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -1124,7 +820,7 @@
       "description": "Performance optimization mod for rendering",
       "source": "modrinth",
       "location": "sodium",
-      "version": "mc1.21.11-0.8.12-fabric",
+      "version": "mc26.4-0.9.4-fabric",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIMIZATION",
@@ -1141,7 +837,7 @@
       "description": "Sound enhancement mod",
       "source": "modrinth",
       "location": "sound",
-      "version": "2.4.22+edge+1.21.11-fabric",
+      "version": "2.7.0+26.4-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -1152,47 +848,13 @@
         }
       ]
     },
-      {
-      "id": "showskin",
-      "name": "Show Me Your Skin",
-      "description": "A mod to hide or customize armor rendering. ",
-      "source": "modrinth",
-      "location": "show-me-your-skin",
-      "version": "2.0.2+1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "PLAYER",
-      "authors": [
-        {
-          "name": "enjarai",
-          "link": "https://modrinth.com/user/enjarai"
-        }
-      ]
-    },
-      {
-      "id": "spatial-gui",
-      "name": "Spatial GUI",
-      "description": "Inventory screens as a 3D plane",
-      "source": "ddl",
-      "location": "https://github.com/Olinus10/Spatial-GUI-Wynn/releases/download/releases/spatial-gui-wynnfix-1.12.0+1.21.11-fabric.jar",
-      "version": "1.7.1-fabric+1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "tastytrash",
-          "link": "https://modrinth.com/user/tastytrash"
-        }
-      ]
-    },
     {
       "id": "simplefog",
       "name": "Simple Fog Control",
       "description": "Allows simple control over water, nether and terrain fog",
       "source": "modrinth",
       "location": "simplefog",
-      "version": "2.0.12",
+      "version": "2.0.15",
       "optional": true,
       "default_enabled": false,
       "category": "RENDER DISTANCE",
@@ -1203,30 +865,13 @@
         }
       ]
     },
-      {
-      "id": "subtle-effects",
-      "name": "Subtle Effects",
-      "description": "Immersive particles and sounds",
-      "source": "modrinth",
-      "location": "subtle-effects",
-      "version": "1.13.2",
-      "optional": true,
-      "default_enabled": false,
-      "category": "IMMERSIVE",
-      "authors": [
-        {
-          "name": "MincraftEinstein",
-          "link": "https://modrinth.com/user/MincraftEinstein"
-        }
-      ]
-    },
     {
       "id": "searchables",
       "name": "Searchables",
       "description": "Adds search functionality to various menus",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/fuuu3xnx/versions/8t7XWQgt/Searchables-fabric-1.21.11-1.0.4.jar",
-      "version": "1.0.4",
+      "location": "https://cdn.modrinth.com/data/fuuu3xnx/versions/94oAHeMG/Searchables-fabric-26.4-1.0.1.jar",
+      "version": "1.0.1",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIONS",
@@ -1238,29 +883,12 @@
       ]
     },
     {
-      "id": "serverpack-priority",
-      "name": "Server Pack Priority",
-      "description": "Gives server resource packs higher priority",
-      "source": "modrinth",
-      "location": "serverpack-priority",
-      "version": "1.0.2-1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "MISC",
-      "authors": [
-        {
-          "name": "commander",
-          "link": "https://modrinth.com/user/commander"
-        }
-      ]
-    },
-    {
       "id": "shoulder-surfing-reloaded",
       "name": "Shoulder Surfing Reloaded",
       "description": "Toggable shoulder surfing perspective",
       "source": "modrinth",
       "location": "shoulder-surfing-reloaded",
-      "version": "1.21.11-4.18.2+fabric",
+      "version": "26.4-5.4.0+fabric",
       "optional": true,
       "default_enabled": false,
       "category": "PLAYER",
@@ -1277,7 +905,7 @@
       "description": "Extra features for Sodium",
       "source": "modrinth",
       "location": "sodium-extra",
-      "version": "mc1.21.11-0.8.2+fabric",
+      "version": "mc26.4-0.9.9+fabric",
       "optional": false,
       "default_enabled": true,
       "category": "OPTIONS",
@@ -1287,7 +915,9 @@
           "link": "https://modrinth.com/user/FlashyReese"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
     {
       "id": "sound-physics-remastered",
@@ -1295,7 +925,7 @@
       "description": "Adds realistic sound physics",
       "source": "modrinth",
       "location": "sound-physics-remastered",
-      "version": "fabric-1.21.11-1.5.1",
+      "version": "fabric-1.5.4+26.4",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -1312,7 +942,7 @@
       "description": "Performance profiling tool",
       "source": "modrinth",
       "location": "spark",
-      "version": "1.10.170-fabric",
+      "version": "1.10.201-fabric",
       "optional": false,
       "default_enabled": true,
       "category": "MISC",
@@ -1329,7 +959,7 @@
       "description": "Placeholder API for text",
       "source": "modrinth",
       "location": "placeholder-api",
-      "version": "2.8.1+1.21.10",
+      "version": "3.3.0+26.4",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -1340,13 +970,13 @@
         }
       ]
     },
-      {
+    {
       "id": "playeranims",
       "name": "PlayerAnimationLibrary",
       "description": "Player animation library mod",
       "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/ha1mEyJS/versions/97vS1xaQ/PlayerAnimationLibFabric-1.1.6%2Bmc.1.21.11.jar",
-      "version": "1.1.6",
+      "location": "https://cdn.modrinth.com/data/ha1mEyJS/versions/fN0Xg4Uq/PlayerAnimationLibMerged-1.3.0%2Bmc.26.x.jar",
+      "version": "1.3.0+mc.26.x",
       "optional": true,
       "default_enabled": false,
       "category": "LIBRARY",
@@ -1358,29 +988,12 @@
       ]
     },
     {
-      "id": "ukulib",
-      "name": "ukulib",
-      "description": "LIBRARY mod",
-      "source": "modrinth",
-      "location": "ukulib",
-      "version": "1.10.2+1.21.11",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "uku",
-          "link": "https://modrinth.com/user/uku"
-        }
-      ]
-    },
-        {
       "id": "variants-cit",
       "name": "Video Tape",
       "description": "Supports CIT models in texturepacks",
       "source": "modrinth",
       "location": "variants-cit",
-      "version": "4.11.1+1.21.9",
+      "version": "5.9.0+26.4",
       "optional": false,
       "default_enabled": true,
       "category": "TEXTUREPACKS",
@@ -1391,30 +1004,13 @@
         }
       ]
     },
-            {
-      "id": "rsls",
-      "name": "Raise Sound Limit Simplified",
-      "description": "Raises the sound limit",
-      "source": "modrinth",
-      "location": "rsls",
-      "version": "1.1.14",
-      "optional": false,
-      "default_enabled": true,
-      "category": "SOUNDS",
-      "authors": [
-        {
-          "name": "ishland",
-          "link": "https://modrinth.com/user/ishland"
-        }
-      ]
-    },
     {
       "id": "visuality",
       "name": "Visuality",
       "description": "Immersive particle effects",
       "source": "modrinth",
       "location": "visuality",
-      "version": "0.7.12+1.21.11",
+      "version": "0.7.15+26.3",
       "optional": true,
       "default_enabled": false,
       "category": "IMMERSIVE",
@@ -1426,46 +1022,12 @@
       ]
     },
     {
-      "id": "viewboboptions",
-      "name": "View Bobbing Options",
-      "description": "Customizable view bobbing settings",
-      "source": "modrinth",
-      "location": "viewboboptions",
-      "version": "0.4.1+1.21.11",
-      "optional": true,
-      "default_enabled": false,
-      "category": "OPTIONS",
-      "authors": [
-        {
-          "name": "GravityIO",
-          "link": "https://modrinth.com/user/GravityIO"
-        }
-      ]
-    },
-    {
-      "id": "wavey-capes",
-      "name": "Wavey Capes",
-      "description": "Adds physics to capes",
-      "source": "ddl",
-      "location": "https://cdn.modrinth.com/data/kYuIpRLv/versions/fpGe4KN7/waveycapes-fabric-1.8.2-mc1.21.11.jar",
-      "version": "1.8.2",
-      "optional": true,
-      "default_enabled": false,
-      "category": "PLAYER",
-      "authors": [
-        {
-          "name": "tr7zw",
-          "link": "https://modrinth.com/user/tr7zw"
-        }
-      ]
-    },
-    {
       "id": "vow",
       "name": "Voices of Wynn",
       "description": "Adds voice acting to NPCs",
       "source": "modrinth",
       "location": "vow",
-      "version": "v3.0.0",
+      "version": "v4.0.0",
       "optional": true,
       "default_enabled": false,
       "category": "SOUND",
@@ -1477,46 +1039,12 @@
       ]
     },
     {
-      "id": "voxy",
-      "name": "Voxy",
-      "description": "High detail LODs for Minecraft",
-      "source": "modrinth",
-      "location": "voxy",
-      "version": "0.2.16-beta",
-      "optional": true,
-      "default_enabled": false,
-      "category": "RENDER DISTANCE",
-      "authors": [
-        {
-          "name": "cortex",
-          "link": "https://modrinth.com/user/cortex"
-        }
-      ]
-    },
-    {
-      "id": "w-horizon",
-      "name": "WynnHorizon",
-      "description": "Adjusted LODs for Wynncraft",
-      "source": "modrinth",
-      "location": "wynnhorizon",
-      "version": "0.1.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "RENDER DISTANCE",
-      "authors": [
-        {
-          "name": "dashless",
-          "link": "https://modrinth.com/user/dashless"
-        }
-      ]
-    },
-    {
       "id": "wynntils",
       "name": "Wynntils",
       "description": "Quality of life features for Wynncraft",
       "source": "modrinth",
       "location": "wynntils",
-      "version": "v4.2.19",
+      "version": "v5.0.0-beta.2",
       "optional": true,
       "default_enabled": false,
       "category": "WYNNCRAFT",
@@ -1533,7 +1061,7 @@
       "description": "A mod that implements a dynamic weather engine",
       "source": "modrinth",
       "location": "wynncraft-dynamic-weather",
-      "version": "1.2.0-1.21.11",
+      "version": "1.3.1-26.4",
       "optional": true,
       "default_enabled": false,
       "category": "IMMERSIVE",
@@ -1543,15 +1071,18 @@
           "link": "https://modrinth.com/user/quikjay"
         }
       ],
-     "dependencies": ["barriers-dont-block-rain", "particle-rain"]
+      "dependencies": [
+        "barriers-dont-block-rain",
+        "particle-rain"
+      ]
     },
-      {
+    {
       "id": "windy",
       "name": "Windy",
       "description": "Ambient wind particles",
       "source": "modrinth",
       "location": "windy",
-      "version": "1.1.1+1.21.11-fabric",
+      "version": "1.1.1+26.1",
       "optional": true,
       "default_enabled": false,
       "category": "IMMERSIVE",
@@ -1563,116 +1094,12 @@
       ]
     },
     {
-      "id": "weaponmaster",
-      "name": "YDM's Weapon Master",
-      "description": "Carry your weapon on your back",
-      "source": "modrinth",
-      "location": "weaponmaster",
-      "version": "fabric-1.21.11-4.4.4",
-      "optional": true,
-      "default_enabled": false,
-      "category": "PLAYER",
-      "authors": [
-        {
-          "name": "YourDailyModder",
-          "link": "https://modrinth.com/user/YourDailyModder"
-        }
-      ]
-    },
-        {
-      "id": "nopet",
-      "name": "Wynncraft Hide Pets",
-      "description": "Toggle pet visibilty",
-      "source": "modrinth",
-      "location": "wynncraft-hide-pets",
-      "version": "1.0.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "WYNNCRAFT",
-      "authors": [
-        {
-          "name": "xcyn",
-          "link": "https://modrinth.com/user/xcyn"
-        }
-      ]
-    },
-      {
-      "id": "wynnvista",
-      "name": "Wynn Vista",
-      "description": "Distant Horizons render distance when outside the Wynncraft map",
-      "source": "modrinth",
-      "location": "wynnvista",
-      "version": "2.2.2",
-      "optional": true,
-      "default_enabled": false,
-      "category": "RENDER DISTANCE",
-      "authors": [
-        {
-          "name": "DrBiznes",
-          "link": "https://modrinth.com/user/DrBiznes"
-        }
-      ],
-     "dependencies": ["distanthorizons"]
-    },
-          {
-      "id": "wynnmounts",
-      "name": "Wynn Mounts",
-      "description": "Overlay to simplyfy mount training, feeding and breeding",
-      "source": "ddl",
-      "location": "https://github.com/kmaxii/wynnmounts/releases/download/v0.1.0/wynnmounts-0.1.0.jar",
-      "version": "1.3.0_0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "WYNNCRAFT",
-      "authors": [
-        {
-          "name": "Kmaxi",
-          "link": "https://modrinth.com/user/kmaxi"
-        }
-      ]
-    },
-    {
-      "id": "wynnanimated",
-      "name": "WynnAnimated",
-      "description": "Wynncraft character animations",
-      "source": "ddl",
-      "location": "https://mediafilez.forgecdn.net/files/7617/50/WynnAnimated-0.1.4%2B1.21.11.jar",
-      "version": "1.0.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "PLAYER",
-      "authors": [
-        {
-          "name": "sweenuss",
-          "link": "https://www.curseforge.com/members/sweenuss/projects"
-        }
-      ],
-     "dependencies": ["wynntils", "playeranims"]
-    },
-    {
-      "id": "yosbr",
-      "name": "Your Options Shall Be Respected",
-      "description": "Persists mod configurations",
-      "source": "modrinth",
-      "location": "yosbr",
-      "version": "0.1.2",
-      "optional": false,
-      "default_enabled": true,
-      "category": "OPTIONS",
-      "authors": [
-        {
-          "name": "shedaniel",
-          "link": "https://modrinth.com/user/shedaniel"
-        }
-      ]
-    },
-    {
       "id": "yacl",
       "name": "YetAnotherConfigfabricLib",
       "description": "Configuration LIBRARY",
       "source": "modrinth",
       "location": "yacl",
-      "version": "3.8.2+1.21.11-fabric",
+      "version": "3.9.12+26.4-fabric",
       "optional": false,
       "default_enabled": true,
       "category": "LIBRARY",
@@ -1689,7 +1116,7 @@
       "description": "Adds toggable zoom",
       "source": "modrinth",
       "location": "zoomify",
-      "version": "2.15.1+1.21.11",
+      "version": "2.17.2+mc26.4",
       "optional": true,
       "default_enabled": false,
       "category": "MISC",
@@ -1701,100 +1128,14 @@
       ]
     }
   ],
-  
   "resourcepacks": [
-    {
-      "id": "cubic-sun-moon",
-      "name": "Cubic Sun & Moon",
-      "description": "Make the sun and moon cubic",
-      "source": "modrinth",
-      "location": "cubic-sun-moon",
-      "version": "1.8.5",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "JoeFly",
-          "link": "https://modrinth.com/user/JoeFly"
-        }
-      ]
-    },
-    {
-      "id": "wynncraft-fancy-professions-materials",
-      "name": "Wynncraft Fancy Professions Materials",
-      "description": "Resprites all professions materials",
-      "source": "modrinth",
-      "location": "wynncraft-fancy-professions-materials",
-      "version": "2.2.1",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "scott_pomegranate",
-          "link": "https://modrinth.com/user/scott_pomegranate"
-        }
-      ]
-    },
-    {
-      "id": "wynnphony-orchestra",
-      "name": "Wynnphony: Orchestra",
-      "description": "Enhanced orchestral music",
-      "source": "modrinth",
-      "location": "wynnphony-orchestra",
-      "version": "1.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "corpe",
-          "link": "https://modrinth.com/user/corpe"
-        }
-      ]
-    },
-    {
-      "id": "clearer-water",
-      "name": "Clearer Water",
-      "description": "Enhanced water textures",
-      "source": "modrinth",
-      "location": "clearer-water",
-      "version": "1.3",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "Mugget",
-          "link": "https://modrinth.com/user/Mugget"
-        }
-      ]
-    },
-    {
-      "id": "wynn-fl2",
-      "name": "Wynnic Fables & Legends -2-",
-      "description": "More custom weapon models",
-      "source": "modrinth",
-      "location": "wynn-fl2",
-      "version": "2.2.1_VCIT",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "Rythew",
-          "link": "https://modrinth.com/user/Rythew"
-        }
-      ]
-    },
     {
       "id": "gentler-weather-sounds",
       "name": "Gentler Weather Sounds",
       "description": "Weather sounds you wont mind listening to",
       "source": "modrinth",
       "location": "gentler-weather-sounds",
-      "version": "2.1.0",
+      "version": "2.3.0",
       "optional": true,
       "default_enabled": false,
       "category": "TEXTUREPACKS",
@@ -1804,27 +1145,8 @@
           "link": "https://modrinth.com/user/VesMaybeVesper"
         }
       ]
-    },
-    {
-      "id": "fresh-moves",
-      "name": "Fresh Moves",
-      "description": "Enhanced player animations",
-      "source": "modrinth",
-      "location": "tras-fresh-PLAYER",
-      "version": "3.1.1",
-      "optional": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "TrasTick",
-          "link": "https://modrinth.com/user/TrasTick"
-        }
-      ],
-      "dependencies": ["entitytexturefeatures", "entity-model-features"]
     }
   ],
-  
   "shaderpacks": [
     {
       "id": "complementary-unbound",
@@ -1832,7 +1154,7 @@
       "description": "Beautiful shader with excellent performance",
       "source": "modrinth",
       "location": "complementary-unbound",
-      "version": "r5.8.1",
+      "version": "r5.10.1",
       "optional": true,
       "default_enabled": false,
       "category": "SHADERS",
@@ -1842,46 +1164,11 @@
           "link": "https://modrinth.com/user/EminGT"
         }
       ],
-      "dependencies": ["iris"]
-    },
-        {
-      "id": "bsl",
-      "name": "BSL Shaders",
-      "description": "It's bright, colorful, and distinct.",
-      "source": "modrinth",
-      "location": "bsl-shaders",
-      "version": "10.1.1",
-      "optional": true,
-      "default_enabled": false,
-      "category": "SHADERS",
-      "authors": [
-        {
-          "name": "CaptTatsu",
-          "link": "https://modrinth.com/user/CaptTatsu"
-        }
-      ],
-      "dependencies": ["iris"]
-    },
-    {
-      "id": "photon-shader",
-      "name": "Photon Shaders",
-      "description": "Beautiful shader with realistic clouds and weather",
-      "source": "modrinth",
-      "location": "photon-shader",
-      "version": "v1.3b",
-      "optional": true,
-      "default_enabled": false,
-      "category": "SHADERS",
-      "authors": [
-        {
-          "name": "sixthsurge",
-          "link": "https://modrinth.com/user/sixthsurge"
-        }
-      ],
-      "dependencies": ["iris"]
-    } 
+      "dependencies": [
+        "iris"
+      ]
+    }
   ],
-
   "include": [
     {
       "id": "panorama",
@@ -1932,7 +1219,7 @@
       "ignore_update": true,
       "category": "OPTIONS"
     },
-      {
+    {
       "id": "data",
       "name": "ServerData",
       "description": "Server preset",
@@ -1969,22 +1256,11 @@
       "can_reset": true,
       "default_enabled": false,
       "category": "SHADERS",
-      "dependencies": ["complementary-unbound"]
+      "dependencies": [
+        "complementary-unbound"
+      ]
     },
-        {
-      "id": "photon-settings",
-      "name": "Photon Settings",
-      "description": "Shader settings for Photon shaders",
-      "source": "github",
-      "location": "shaderpacks/main.zip.txt",
-      "version": "1.0",
-      "optional": true,
-      "can_reset": true,
-      "default_enabled": false,
-      "category": "SHADERS",
-      "dependencies": ["photon-shader"]
-    },
-      {
+    {
       "id": "euphoria-settings",
       "name": "Euphoria Settings",
       "description": "Shader settings for Euphoria Patches",
@@ -1995,52 +1271,865 @@
       "can_reset": true,
       "default_enabled": false,
       "category": "SHADERS",
-      "dependencies": ["complementary-unbound", "euphoria-patches"] 
-    }
-  ],
-  
-  "remote_include": [
-        {
-          "id": "distant-horizons-data",
-          "name": "Distant Horizons Server Data",
-          "description": "Pre-generated LOD data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/uxxdd9r0m8b41h6lav2pa/Wynncraft.zip?rlkey=znyfiine70xd5aov962xoyuxt&st=jor3zj3f&dl=1",
-          "path": "Distant_Horizons_server_data",
-          "version": "2.1",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["distanthorizons"]
-        },
-        {
-          "id": "bobby-folder",
-          "name": "Bobby World Data",
-          "description": "Bobby data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/psrtij436wy89e8aan0uw/olinus.wynncraft.com.zip?rlkey=b7jegbhe07y1t7bgdtx43n3ij&st=4t56l374&dl=1",
-          "path": ".bobby",
-          "version": "3.0",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["bobby"]
-        },
-        {
-          "id": "voxy-data",
-          "name": "Voxy Server Data",
-          "description": "Pre-generated LOD data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/pq724hbybxq5x7za3dy63/saves.zip?rlkey=hvv0qfqvqj27ruj2kisddfegp&st=6sgvwra3&dl=1",
-          "path": ".voxy",
-          "version": "1.0",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["voxy"]
-        }
+      "dependencies": [
+        "complementary-unbound",
+        "euphoria-patches"
       ]
     }
+  ],
+  "remote_include": [
+    {
+      "id": "distant-horizons-data",
+      "name": "Distant Horizons Server Data",
+      "description": "Pre-generated LOD data for Wynncraft",
+      "source": "ddl",
+      "location": "https://www.dropbox.com/scl/fi/uxxdd9r0m8b41h6lav2pa/Wynncraft.zip?rlkey=znyfiine70xd5aov962xoyuxt&st=jor3zj3f&dl=1",
+      "path": "Distant_Horizons_server_data",
+      "version": "2.1",
+      "optional": true,
+      "default_enabled": false,
+      "can_reset": true,
+      "category": "RENDER DISTANCE",
+      "dependencies": [
+        "distanthorizons"
+      ]
+    },
+    {
+      "id": "bobby-folder",
+      "name": "Bobby World Data",
+      "description": "Bobby data for Wynncraft",
+      "source": "ddl",
+      "location": "https://www.dropbox.com/scl/fi/psrtij436wy89e8aan0uw/olinus.wynncraft.com.zip?rlkey=b7jegbhe07y1t7bgdtx43n3ij&st=4t56l374&dl=1",
+      "path": ".bobby",
+      "version": "3.0",
+      "optional": true,
+      "default_enabled": false,
+      "can_reset": true,
+      "category": "RENDER DISTANCE",
+      "dependencies": [
+        "bobby"
+      ]
+    }
+  ],
+  "_disabled_for_26_4": {
+    "mods": [
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (barriers-dont-block-rain)",
+        "id": "barriers-dont-block-rain",
+        "name": "Barrier's Don't Block Rain",
+        "description": "Makes barriers not block rain effects",
+        "source": "modrinth",
+        "location": "barriers-dont-block-rain",
+        "version": "1.0.6",
+        "optional": true,
+        "default_enabled": false,
+        "category": "IMMERSIVE",
+        "authors": [
+          {
+            "name": "commander",
+            "link": "https://modrinth.com/user/commander"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (betterf3)",
+        "id": "betterf3",
+        "name": "BetterF3",
+        "description": "Improves the F3 debug screen",
+        "source": "modrinth",
+        "location": "betterf3",
+        "version": "17.0.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "OPTIONS",
+        "authors": [
+          {
+            "name": "TreyRuffy",
+            "link": "https://modrinth.com/user/TreyRuffy"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (capes)",
+        "id": "capes",
+        "name": "Capes",
+        "description": "Adds custom capes",
+        "source": "modrinth",
+        "location": "capes",
+        "version": "1.5.10+1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "PLAYER",
+        "authors": [
+          {
+            "name": "caelthecolher",
+            "link": "https://modrinth.com/user/caelthecolher"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (chatanimation)",
+        "id": "chatanimation",
+        "name": "Chat Animation",
+        "description": "Adds an animation to chat messages",
+        "source": "ddl",
+        "location": "https://cdn.modrinth.com/data/DnNYdJsx/versions/MdhlSl4K/chatanimation-fabric-1.21.11-1.1.3.jar",
+        "version": "1.1.3",
+        "optional": true,
+        "default_enabled": false,
+        "category": "ANIMATIONS",
+        "authors": [
+          {
+            "name": "Ezzenix",
+            "link": "https://modrinth.com/user/Ezzenix"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (cicada)",
+        "id": "cicada",
+        "name": "CICADA",
+        "description": "Development Aid",
+        "source": "ddl",
+        "location": "https://cdn.modrinth.com/data/IwCkru1D/versions/CqAskfnS/cicada-lib-0.14.3%2B1.21.9-1.21.10.jar",
+        "version": "0.14.3+1.21.9-1.21.10",
+        "optional": false,
+        "default_enabled": true,
+        "category": "LIBRARY",
+        "authors": [
+          {
+            "name": "enjarai",
+            "link": "https://modrinth.com/user/enjarai"
+          }
+        ]
+      },
+      {
+        "reason": "not on Modrinth (was mediafilez.forgecdn.net)",
+        "id": "cullleaves-fabric",
+        "name": "Cull Leaves",
+        "description": "Optimizes leaf rendering",
+        "source": "ddl",
+        "location": "https://mediafilez.forgecdn.net/files/5441/879/cullleaves-fabric-3.4.0.jar",
+        "version": "4.1.1.1+1.21.11-fabric",
+        "optional": true,
+        "default_enabled": false,
+        "category": "OPTIMIZATION",
+        "authors": [
+          {
+            "name": "motschen",
+            "link": "https://www.curseforge.com/members/motschen"
+          }
+        ]
+      },
+      {
+        "reason": "not on Modrinth (was mediafilez.forgecdn.net)",
+        "id": "cupboard",
+        "name": "Cupboard",
+        "description": "LIBRARY mod",
+        "source": "ddl",
+        "location": "https://mediafilez.forgecdn.net/files/7404/66/cupboard-fabric-1.21.11-3.1.jar",
+        "version": "3.1",
+        "optional": false,
+        "default_enabled": true,
+        "category": "LIBRARY",
+        "authors": [
+          {
+            "name": "someaddon",
+            "link": "https://www.curseforge.com/members/someaddon"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (continuity)",
+        "id": "continuity",
+        "name": "Continuity",
+        "description": "Connected textures for resource packs",
+        "source": "modrinth",
+        "location": "continuity",
+        "version": "3.0.1-beta.1+1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "MISC",
+        "authors": [
+          {
+            "name": "PepperCode1",
+            "link": "https://modrinth.com/user/PepperCode1"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (dynamiccrosshair)",
+        "id": "dynamiccrosshair",
+        "name": "Dynamic Crosshair",
+        "description": "Makes the crosshair change based on what you're looking at",
+        "source": "modrinth",
+        "location": "dynamiccrosshair",
+        "version": "9.11+1.21.11-fabric",
+        "optional": true,
+        "default_enabled": false,
+        "category": "GUI",
+        "authors": [
+          {
+            "name": "Crendgrim",
+            "link": "https://modrinth.com/user/Crendgrim"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (immersive-ui)",
+        "id": "im-ui",
+        "name": "Immersive UI",
+        "description": "Enhance your gameplay experience with animated UI components",
+        "source": "modrinth",
+        "location": "immersive-ui",
+        "version": "0.3.6",
+        "optional": true,
+        "default_enabled": false,
+        "category": "GUI",
+        "authors": [
+          {
+            "name": "catboybinary",
+            "link": "https://modrinth.com/user/catboybinary"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (macos-input-fixes)",
+        "id": "macos-input-fixes",
+        "name": "MacOS Input Fixes",
+        "description": "Fixes input issues on macOS",
+        "source": "modrinth",
+        "location": "macos-input-fixes",
+        "version": "1.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "OPTIONS",
+        "authors": [
+          {
+            "name": "hamarb123",
+            "link": "https://modrinth.com/user/hamarb123"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (no-resource-pack-warnings)",
+        "id": "no-resource-pack-warnings",
+        "name": "No Resource Pack Warnings",
+        "description": "Removes resource pack warning messages",
+        "source": "modrinth",
+        "location": "no-resource-pack-warnings",
+        "version": "1.4.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "OPTIONS",
+        "authors": [
+          {
+            "name": "Space Walker",
+            "link": "https://modrinth.com/user/Space%20Walker"
+          }
+        ]
+      },
+      {
+        "reason": "not on Modrinth (was github.com)",
+        "id": "notifier",
+        "name": "Notifier",
+        "description": "Adds notification system",
+        "source": "ddl",
+        "location": "https://github.com/Wynncraft-Overhaul/notifier/releases/download/1.2.0-1.21.11/notifier-1.2.0-1.21.11.jar",
+        "version": "1.2.0-1.21",
+        "optional": false,
+        "default_enabled": true,
+        "category": "MISC",
+        "authors": [
+          {
+            "name": "commander",
+            "link": "https://modrinth.com/user/commander"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (owo-lib)",
+        "id": "owo-lib",
+        "name": "oωo (owo-lib)",
+        "description": "LIBRARY mod",
+        "source": "modrinth",
+        "location": "owo-lib",
+        "version": "0.13.0+1.21.11",
+        "optional": false,
+        "default_enabled": true,
+        "category": "LIBRARY",
+        "authors": [
+          {
+            "name": "glisco",
+            "link": "https://modrinth.com/user/glisco"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (shatterbyte-lib)",
+        "id": "octo",
+        "name": "OctoLib",
+        "description": "Collection of shared code for OctoStudios' mods",
+        "source": "modrinth",
+        "location": "shatterbyte-lib",
+        "version": "0.6.0.8",
+        "optional": false,
+        "default_enabled": true,
+        "category": "LIBRARY",
+        "authors": [
+          {
+            "name": "SSKirillSS",
+            "link": "https://modrinth.com/user/SSKirillSS"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (particle-rain)",
+        "id": "particle-rain",
+        "name": "Particle Rain",
+        "description": "Enhances rain with particles",
+        "source": "modrinth",
+        "location": "particle-rain",
+        "version": "v4.0.3+1.21.11-fabric",
+        "optional": true,
+        "default_enabled": false,
+        "category": "IMMERSIVE",
+        "authors": [
+          {
+            "name": "PigCart",
+            "link": "https://modrinth.com/user/PigCart"
+          }
+        ],
+        "dependencies": [
+          "yacl"
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (particular-reforged)",
+        "id": "particular",
+        "name": "Particular",
+        "description": "Adds water effects",
+        "source": "modrinth",
+        "location": "particular-reforged",
+        "version": "1.3.2",
+        "optional": true,
+        "default_enabled": false,
+        "category": "IMMERSIVE",
+        "authors": [
+          {
+            "name": "Chai",
+            "link": "https://modrinth.com/user/Chai"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (hud-manager)",
+        "id": "removehud",
+        "name": "HUD Manager",
+        "description": "Adds toggle to hide the HUD",
+        "source": "modrinth",
+        "location": "hud-manager",
+        "version": "3.4.1+mc1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "GUI",
+        "authors": [
+          {
+            "name": "i5wear",
+            "link": "https://modrinth.com/user/i5wear"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (show-me-your-skin)",
+        "id": "showskin",
+        "name": "Show Me Your Skin",
+        "description": "A mod to hide or customize armor rendering. ",
+        "source": "modrinth",
+        "location": "show-me-your-skin",
+        "version": "2.0.2+1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "PLAYER",
+        "authors": [
+          {
+            "name": "enjarai",
+            "link": "https://modrinth.com/user/enjarai"
+          }
+        ]
+      },
+      {
+        "reason": "WynnFix fork is GitHub-only; upstream 'spatial-gui' on Modrinth has 26.4 (1.13.2-hotfix beta)",
+        "id": "spatial-gui",
+        "name": "Spatial GUI",
+        "description": "Inventory screens as a 3D plane",
+        "source": "ddl",
+        "location": "https://github.com/Olinus10/Spatial-GUI-Wynn/releases/download/releases/spatial-gui-wynnfix-1.12.0+1.21.11-fabric.jar",
+        "version": "1.7.1-fabric+1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "GUI",
+        "authors": [
+          {
+            "name": "tastytrash",
+            "link": "https://modrinth.com/user/tastytrash"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (subtle-effects)",
+        "id": "subtle-effects",
+        "name": "Subtle Effects",
+        "description": "Immersive particles and sounds",
+        "source": "modrinth",
+        "location": "subtle-effects",
+        "version": "1.13.2",
+        "optional": true,
+        "default_enabled": false,
+        "category": "IMMERSIVE",
+        "authors": [
+          {
+            "name": "MincraftEinstein",
+            "link": "https://modrinth.com/user/MincraftEinstein"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (serverpack-priority)",
+        "id": "serverpack-priority",
+        "name": "Server Pack Priority",
+        "description": "Gives server resource packs higher priority",
+        "source": "modrinth",
+        "location": "serverpack-priority",
+        "version": "1.0.2-1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "MISC",
+        "authors": [
+          {
+            "name": "commander",
+            "link": "https://modrinth.com/user/commander"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (ukulib)",
+        "id": "ukulib",
+        "name": "ukulib",
+        "description": "LIBRARY mod",
+        "source": "modrinth",
+        "location": "ukulib",
+        "version": "1.10.2+1.21.11",
+        "optional": false,
+        "default_enabled": true,
+        "category": "LIBRARY",
+        "authors": [
+          {
+            "name": "uku",
+            "link": "https://modrinth.com/user/uku"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (rsls)",
+        "id": "rsls",
+        "name": "Raise Sound Limit Simplified",
+        "description": "Raises the sound limit",
+        "source": "modrinth",
+        "location": "rsls",
+        "version": "1.1.14",
+        "optional": false,
+        "default_enabled": true,
+        "category": "SOUNDS",
+        "authors": [
+          {
+            "name": "ishland",
+            "link": "https://modrinth.com/user/ishland"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (viewboboptions)",
+        "id": "viewboboptions",
+        "name": "View Bobbing Options",
+        "description": "Customizable view bobbing settings",
+        "source": "modrinth",
+        "location": "viewboboptions",
+        "version": "0.4.1+1.21.11",
+        "optional": true,
+        "default_enabled": false,
+        "category": "OPTIONS",
+        "authors": [
+          {
+            "name": "GravityIO",
+            "link": "https://modrinth.com/user/GravityIO"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (wavey-capes)",
+        "id": "wavey-capes",
+        "name": "Wavey Capes",
+        "description": "Adds physics to capes",
+        "source": "ddl",
+        "location": "https://cdn.modrinth.com/data/kYuIpRLv/versions/fpGe4KN7/waveycapes-fabric-1.8.2-mc1.21.11.jar",
+        "version": "1.8.2",
+        "optional": true,
+        "default_enabled": false,
+        "category": "PLAYER",
+        "authors": [
+          {
+            "name": "tr7zw",
+            "link": "https://modrinth.com/user/tr7zw"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (voxy)",
+        "id": "voxy",
+        "name": "Voxy",
+        "description": "High detail LODs for Minecraft",
+        "source": "modrinth",
+        "location": "voxy",
+        "version": "0.2.16-beta",
+        "optional": true,
+        "default_enabled": false,
+        "category": "RENDER DISTANCE",
+        "authors": [
+          {
+            "name": "cortex",
+            "link": "https://modrinth.com/user/cortex"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (wynnhorizon)",
+        "id": "w-horizon",
+        "name": "WynnHorizon",
+        "description": "Adjusted LODs for Wynncraft",
+        "source": "modrinth",
+        "location": "wynnhorizon",
+        "version": "0.1.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "RENDER DISTANCE",
+        "authors": [
+          {
+            "name": "dashless",
+            "link": "https://modrinth.com/user/dashless"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (weaponmaster)",
+        "id": "weaponmaster",
+        "name": "YDM's Weapon Master",
+        "description": "Carry your weapon on your back",
+        "source": "modrinth",
+        "location": "weaponmaster",
+        "version": "fabric-1.21.11-4.4.4",
+        "optional": true,
+        "default_enabled": false,
+        "category": "PLAYER",
+        "authors": [
+          {
+            "name": "YourDailyModder",
+            "link": "https://modrinth.com/user/YourDailyModder"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (wynncraft-hide-pets)",
+        "id": "nopet",
+        "name": "Wynncraft Hide Pets",
+        "description": "Toggle pet visibilty",
+        "source": "modrinth",
+        "location": "wynncraft-hide-pets",
+        "version": "1.0.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "WYNNCRAFT",
+        "authors": [
+          {
+            "name": "xcyn",
+            "link": "https://modrinth.com/user/xcyn"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (wynnvista)",
+        "id": "wynnvista",
+        "name": "Wynn Vista",
+        "description": "Distant Horizons render distance when outside the Wynncraft map",
+        "source": "modrinth",
+        "location": "wynnvista",
+        "version": "2.2.2",
+        "optional": true,
+        "default_enabled": false,
+        "category": "RENDER DISTANCE",
+        "authors": [
+          {
+            "name": "DrBiznes",
+            "link": "https://modrinth.com/user/DrBiznes"
+          }
+        ],
+        "dependencies": [
+          "distanthorizons"
+        ]
+      },
+      {
+        "reason": "not on Modrinth (was github.com)",
+        "id": "wynnmounts",
+        "name": "Wynn Mounts",
+        "description": "Overlay to simplyfy mount training, feeding and breeding",
+        "source": "ddl",
+        "location": "https://github.com/kmaxii/wynnmounts/releases/download/v0.1.0/wynnmounts-0.1.0.jar",
+        "version": "1.3.0_0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "WYNNCRAFT",
+        "authors": [
+          {
+            "name": "Kmaxi",
+            "link": "https://modrinth.com/user/kmaxi"
+          }
+        ]
+      },
+      {
+        "reason": "not on Modrinth (was mediafilez.forgecdn.net)",
+        "id": "wynnanimated",
+        "name": "WynnAnimated",
+        "description": "Wynncraft character animations",
+        "source": "ddl",
+        "location": "https://mediafilez.forgecdn.net/files/7617/50/WynnAnimated-0.1.4%2B1.21.11.jar",
+        "version": "1.0.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "PLAYER",
+        "authors": [
+          {
+            "name": "sweenuss",
+            "link": "https://www.curseforge.com/members/sweenuss/projects"
+          }
+        ],
+        "dependencies": [
+          "wynntils",
+          "playeranims"
+        ]
+      },
+      {
+        "reason": "no 26.4 Fabric build on Modrinth (yosbr)",
+        "id": "yosbr",
+        "name": "Your Options Shall Be Respected",
+        "description": "Persists mod configurations",
+        "source": "modrinth",
+        "location": "yosbr",
+        "version": "0.1.2",
+        "optional": false,
+        "default_enabled": true,
+        "category": "OPTIONS",
+        "authors": [
+          {
+            "name": "shedaniel",
+            "link": "https://modrinth.com/user/shedaniel"
+          }
+        ]
+      }
+    ],
+    "resourcepacks": [
+      {
+        "reason": "no 26.4 build on Modrinth (cubic-sun-moon)",
+        "id": "cubic-sun-moon",
+        "name": "Cubic Sun & Moon",
+        "description": "Make the sun and moon cubic",
+        "source": "modrinth",
+        "location": "cubic-sun-moon",
+        "version": "1.8.5",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "JoeFly",
+            "link": "https://modrinth.com/user/JoeFly"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (wynncraft-fancy-professions-materials)",
+        "id": "wynncraft-fancy-professions-materials",
+        "name": "Wynncraft Fancy Professions Materials",
+        "description": "Resprites all professions materials",
+        "source": "modrinth",
+        "location": "wynncraft-fancy-professions-materials",
+        "version": "2.2.1",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "scott_pomegranate",
+            "link": "https://modrinth.com/user/scott_pomegranate"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (wynnphony-orchestra)",
+        "id": "wynnphony-orchestra",
+        "name": "Wynnphony: Orchestra",
+        "description": "Enhanced orchestral music",
+        "source": "modrinth",
+        "location": "wynnphony-orchestra",
+        "version": "1.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "corpe",
+            "link": "https://modrinth.com/user/corpe"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (clearer-water)",
+        "id": "clearer-water",
+        "name": "Clearer Water",
+        "description": "Enhanced water textures",
+        "source": "modrinth",
+        "location": "clearer-water",
+        "version": "1.3",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "Mugget",
+            "link": "https://modrinth.com/user/Mugget"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (wynn-fl2)",
+        "id": "wynn-fl2",
+        "name": "Wynnic Fables & Legends -2-",
+        "description": "More custom weapon models",
+        "source": "modrinth",
+        "location": "wynn-fl2",
+        "version": "2.2.1_VCIT",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "Rythew",
+            "link": "https://modrinth.com/user/Rythew"
+          }
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (tras-fresh-player)",
+        "id": "fresh-moves",
+        "name": "Fresh Moves",
+        "description": "Enhanced player animations",
+        "source": "modrinth",
+        "location": "tras-fresh-PLAYER",
+        "version": "3.1.1",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "TrasTick",
+            "link": "https://modrinth.com/user/TrasTick"
+          }
+        ],
+        "dependencies": [
+          "entitytexturefeatures",
+          "entity-model-features"
+        ]
+      }
+    ],
+    "shaderpacks": [
+      {
+        "reason": "no 26.4 build on Modrinth (bsl-shaders)",
+        "id": "bsl",
+        "name": "BSL Shaders",
+        "description": "It's bright, colorful, and distinct.",
+        "source": "modrinth",
+        "location": "bsl-shaders",
+        "version": "10.1.1",
+        "optional": true,
+        "default_enabled": false,
+        "category": "SHADERS",
+        "authors": [
+          {
+            "name": "CaptTatsu",
+            "link": "https://modrinth.com/user/CaptTatsu"
+          }
+        ],
+        "dependencies": [
+          "iris"
+        ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (photon-shader)",
+        "id": "photon-shader",
+        "name": "Photon Shaders",
+        "description": "Beautiful shader with realistic clouds and weather",
+        "source": "modrinth",
+        "location": "photon-shader",
+        "version": "v1.3b",
+        "optional": true,
+        "default_enabled": false,
+        "category": "SHADERS",
+        "authors": [
+          {
+            "name": "sixthsurge",
+            "link": "https://modrinth.com/user/sixthsurge"
+          }
+        ],
+        "dependencies": [
+          "iris"
+        ]
+      }
+    ],
+    "include": [
+      {
+        "reason": "depends on disabled: photon-shader",
+        "id": "photon-settings",
+        "name": "Photon Settings",
+        "description": "Shader settings for Photon shaders",
+        "source": "github",
+        "location": "shaderpacks/main.zip.txt",
+        "version": "1.0",
+        "optional": true,
+        "can_reset": true,
+        "default_enabled": false,
+        "category": "SHADERS",
+        "dependencies": [
+          "photon-shader"
+        ]
+      }
+    ],
+    "remote_include": [
+      {
+        "reason": "depends on disabled: voxy",
+        "id": "voxy-data",
+        "name": "Voxy Server Data",
+        "description": "Pre-generated LOD data for Wynncraft",
+        "source": "ddl",
+        "location": "https://www.dropbox.com/scl/fi/pq724hbybxq5x7za3dy63/saves.zip?rlkey=hvv0qfqvqj27ruj2kisddfegp&st=6sgvwra3&dl=1",
+        "path": ".voxy",
+        "version": "1.0",
+        "optional": true,
+        "default_enabled": false,
+        "can_reset": true,
+        "category": "RENDER DISTANCE",
+        "dependencies": [
+          "voxy"
+        ]
+      }
+    ]
+  }
+}
