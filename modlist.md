@@ -1,6 +1,6 @@
 # Majestic Overhaul — Modlist
 
-Modpack version: `5.2.1`  
+Modpack version: `5.2.2`  
 Minecraft version: `1.21.11`
 
 ## Mods
@@ -95,8 +95,8 @@ Minecraft version: `1.21.11`
 - WynnAnimated — `1.0.0`
 - Wynncraft Dynamic Weather — `1.2.0-1.21.11`
 - Wynncraft Hide Pets — `1.0.0`
-- WynnIris — `1.2.2+1.21.11-fabric`
-- Wynntils — `v4.2.19`
+- WynnIris — `1.3.0+1.21.11-fabric`
+- Wynntils — `v4.2.21`
 - YDM's Weapon Master — `fabric-1.21.11-4.4.4`
 - YetAnotherConfigfabricLib — `3.8.2+1.21.11-fabric`
 - Your Options Shall Be Respected — `0.1.2`
