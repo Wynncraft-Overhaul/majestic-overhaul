@@ -314,8 +314,8 @@
       "id": "cullleaves-fabric",
       "name": "Cull Leaves",
       "description": "Optimizes leaf rendering",
-      "source": "ddl",
-      "location": "https://mediafilez.forgecdn.net/files/5441/879/cullleaves-fabric-3.4.0.jar",
+      "source": "modrinth",
+      "location": "cull-leaves",
       "version": "4.1.1.1+1.21.11-fabric",
       "optional": true,
       "default_enabled": false,
@@ -324,23 +324,6 @@
         {
           "name": "motschen",
           "link": "https://www.curseforge.com/members/motschen"
-        }
-      ]
-    },
-    {
-      "id": "cupboard",
-      "name": "Cupboard",
-      "description": "LIBRARY mod",
-      "source": "ddl",
-      "location": "https://mediafilez.forgecdn.net/files/7404/66/cupboard-fabric-1.21.11-3.1.jar",
-      "version": "3.1",
-      "optional": false,
-      "default_enabled": true,
-      "category": "LIBRARY",
-      "authors": [
-        {
-          "name": "someaddon",
-          "link": "https://www.curseforge.com/members/someaddon"
         }
       ]
     },
@@ -1866,42 +1849,6 @@
   ],
 
   "include": [
-    {
-      "id": "panorama",
-      "name": "Overhaul Panorama",
-      "description": "Custom menu panorama",
-      "source": "github",
-      "location": "resourcepacks/Wynncraft_Overhaul_Panorama.zip",
-      "version": "1.0",
-      "optional": false,
-      "can_reset": true,
-      "default_enabled": true,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "Elysium",
-          "link": "https://www.youtube.com/@elysium_music"
-        }
-      ]
-    },
-    {
-      "id": "landscapes",
-      "name": "Wynnic Landscapes Remastered",
-      "description": "Custom grass and dirt textures",
-      "source": "github",
-      "location": "resourcepacks/Wynnic_Landscapes_Remastered.zip",
-      "version": "1.0",
-      "optional": true,
-      "can_reset": true,
-      "default_enabled": false,
-      "category": "TEXTUREPACKS",
-      "authors": [
-        {
-          "name": "Olinus10",
-          "link": "https://www.youtube.com/@Olinus10"
-        }
-      ]
-    },
     {
       "id": "config",
       "name": "Configs",
