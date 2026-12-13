@@ -1,13 +1,20 @@
 {
   "entries": [
-         {
+    {
+      "title": "Minor update",
+      "contents": "<p>Modpack version 5.2.2</p><ul><li>UPDATED: Particle Rain, Wynn Mounts, Wynn Vista, WynnIris, Wynntils</li><li>REMOVED: WynnHorizon</li><li>Updated configs and bundled files</li><li>Update modpack and mod versions in universal.json</li><li>Remove WynnHorizon</li><li>Update Particle Rain version to v4.0.3</li><li>Change source and location for spatial-gui</li><li>Remove 'spatial-gui' from presets.json</li></ul>",
+      "date": "December 2026",
+      "version": "5.2.2",
+      "importance": "bugfix"
+    },
+    {
       "title": "Minor update",
       "contents": "<p>Minor updates and fixes</li></ul>",
       "date": "May 2026",
       "version": "5.1.3",
       "importance": "bugfix"
     },
-     {
+    {
       "title": "Minor update",
       "contents": "<p>Minor updates and fixes</li></ul>",
       "date": "April 2026",
@@ -28,35 +35,35 @@
       "version": "5.1.1",
       "importance": "bugfix"
     },
-       {
+    {
       "title": "FRUMA EXPANSION UPDATE",
       "contents": "<p>Updated the modpack to work with the Fruma Expansion</p><ul><li>New mods: Atmosfera, Show Me Your Skin, Immersive UI, OctoLib, Ixeris, ImmediatelyFast, No Chat Clear, Longer Chat History, Windy, Wynncraft Hide Pets, WynnIris</li><li>REMOVED: UkuLib, Cupboard</li><li>UPDATED: Wynntils, Voices of Wynn, Sodium, Fabric Api, Fabric Language Kotlin</li></ul>",
       "date": "April 2026",
       "version": "5.1.0",
       "importance": "major"
     },
-           {
+    {
       "title": "Minor update",
       "contents": "<p>Minor updates and fixes</li></ul>",
       "date": "March 2026",
       "version": "5.0.1",
       "importance": "bugfix"
     },
-          {
+    {
       "title": "1.21.11 UPDATE",
       "contents": "<p>Updated the modpack to 1.21.11</p><ul><li>New VOXY render distance support</li><li>REMOVED: Wynncraft Donjons, Wynncraft Fables and Legends, Falling Leaves(replaced by Particular), Iceberg, Legendary Tooltips, Prism Lib, Ukulib, Wynncraft Tooltips</li><li>UPDATED: Wynntils & Voices of Wynn</li></ul>",
       "date": "February 2026",
       "version": "5.0.0",
       "importance": "major"
     },
-      {
+    {
       "title": "Major Installer Overhaul",
       "contents": "<p>Complete rework of the installer</p><ul><li>New functions and customizability</li><li>NEW: Better Grassify, Better Clouds, Better Mount HUD, Bad Optimizations, Cool Raid, DISTANT HORIZONS, Immersive Hotbar, Particular, Simple Fog Control, Subtle Effects, Variants-CIT, Wynn-Vista, Wynn-Stacks, No Armor, Clearer Water & Gentler Weather Sounds</li><li>UPDATED: Wynntils & Voices of Wynn</li></ul>",
       "date": "October 2025",
       "version": "4.0.0",
       "importance": "major"
     },
-      {
+    {
       "title": "Minor Mod Update",
       "contents": "<p>This update updated certain mods:</p><ul><li>UPDATED: CIDADA, Wynntils</li></ul>",
       "date": "July 7, 2025",
@@ -80,7 +87,7 @@
     {
       "title": "Major Modpack Update",
       "contents": "<p>Major update bringing all modpacks to Minecraft 1.21.4</p><ul><li>ADDED: Particular & Zoomify</li><li>UPDATED: Wynntils & Voices of Wynn</li><li>Updated the Legacy Pack to 1.21</li></ul>",
-      "date": "January 28, 2025", 
+      "date": "January 28, 2025",
       "version": "3.0.0",
       "importance": "major"
     },
@@ -103,7 +110,7 @@
     "stats": {
       "stat1_value": "100+",
       "stat1_label": "FEATURES",
-      "stat2_value": "300+", 
+      "stat2_value": "300+",
       "stat2_label": "FPS",
       "stat3_value": "20K+",
       "stat3_label": "DOWNLOADS"
