@@ -24,7 +24,6 @@ Minecraft version: `1.21.11`
 - Cool Rain — `1.3.1-1.21.11`
 - CreativeCore — `2.14.9`
 - Cull Leaves — `4.1.1.1+1.21.11-fabric`
-- Cupboard — `3.1`
 - Debugify — `1.21.11+1.0`
 - Distant Horizons — `2.4.5-b-1.21.11`
 - Dynamic Crosshair — `9.11+1.21.11-fabric`
