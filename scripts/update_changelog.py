@@ -1,10 +1,10 @@
 """Add a changelog.json entry when universal.json's modpack_version changes.
 
 Compares universal.json at the commit that introduced the previous version
-with the current one and writes NEW / UPDATED / REMOVED lines, a line when
-configs or other bundled files changed, and the titles of the commits in
-between that touched pack files (bot and default "Update file.json" style
-titles are skipped).
+with the current one and writes NEW / UPDATED / REMOVED lines, plus a line
+when configs or other bundled files changed. Commit titles are not used: they
+repeat these lines, and changes pushed without a version change would pile up
+in the next entry.
 
 Usage: python3 scripts/update_changelog.py <previous_commit>
   <previous_commit>: commit before this push (github.event.before)
@@ -20,12 +20,6 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUPS = ["mods", "shaderpacks", "resourcepacks", "include", "remote_include"]
-# Commit titles that say nothing beyond the item diff
-NOISE = re.compile(
-    r"\[skip ci\]|^Merge |^Add files via upload|^Update [\w.-]+\.(json|md|txt|py|yml)$"
-    r"|^(Update|Change|Bump) (the )?(modpack )?version",
-    re.IGNORECASE,
-)
 # Files that are part of the pack besides universal.json itself
 PACK_PATHS = ["config", "options.txt", "servers.dat", "resourcepacks", "shaderpacks"]
 
@@ -106,15 +100,10 @@ def main():
         lines.append("REMOVED: " + ", ".join(removed))
     if git("diff", "--name-only", base, "HEAD", "--", *PACK_PATHS).strip():
         lines.append("Updated configs and bundled files")
-    titles = git("log", "--format=%s", "--no-merges", f"{base}..HEAD", "--",
-                 "universal.json", "presets.json", *PACK_PATHS).splitlines()
-    for title in dict.fromkeys(t.strip() for t in titles):  # keep order, drop duplicates
-        if title and not NOISE.search(title):
-            lines.append(title)
 
     level = importance(old_v, new_v)
     entry = {
-        "title": "Major update" if level == "major" else "Minor update",
+        "title": f"Overhaul Update {new_v}",
         "contents": f"<p>Modpack version {new_v}</p><ul>"
         + "".join(f"<li>{escape(l)}</li>" for l in (lines or ["Minor updates and fixes"]))
         + "</ul>",
