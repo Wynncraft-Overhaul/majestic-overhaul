@@ -1,36 +1,43 @@
 {
   "entries": [
     {
-      "title": "Minor update",
-      "contents": "<p>Modpack version 5.2.2</p><ul><li>UPDATED: Particle Rain, Wynn Mounts, Wynn Vista, WynnIris, Wynntils</li><li>REMOVED: WynnHorizon</li><li>Updated configs and bundled files</li><li>Update modpack and mod versions in universal.json</li><li>Remove WynnHorizon</li><li>Update Particle Rain version to v4.0.3</li><li>Change source and location for spatial-gui</li><li>Remove 'spatial-gui' from presets.json</li></ul>",
+      "title": "Overhaul Update 5.2.2",
+      "contents": "<p>Modpack version 5.2.2</p><ul><li>UPDATED: Particle Rain, Wynn Mounts, Wynn Vista, WynnIris, Wynntils</li><li>REMOVED: WynnHorizon</li><li>Updated configs and bundled files</li></ul>",
       "date": "December 2026",
       "version": "5.2.2",
       "importance": "bugfix"
     },
     {
-      "title": "Minor update",
-      "contents": "<p>Minor updates and fixes</li></ul>",
-      "date": "May 2026",
-      "version": "5.1.3",
+      "title": "Overhaul Update 5.2.1",
+      "contents": "<p>Modpack version 5.2.1</p><ul><li>UPDATED: Voices of Wynn</li></ul>",
+      "date": "October 2026",
+      "version": "5.2.1",
       "importance": "bugfix"
     },
     {
+      "title": "Overhaul Update 5.2.0",
+      "contents": "<p>Modpack version 5.2.0</p><ul><li>UPDATED: Wynntils</li><li>NEW: SpatialGUI, Fancy Professions Materials, Wynnphony Orchestra</li><li>REMOVED: KiosWynnModels, No Armor (replaced by Show Me Your Skin)</li></ul>",
+      "date": "October 2026",
+      "version": "5.2.0",
+      "importance": "minor"
+    },
+    {
       "title": "Minor update",
-      "contents": "<p>Minor updates and fixes</li></ul>",
+      "contents": "<p>Minor updates and fixes</p>",
       "date": "April 2026",
       "version": "5.1.3",
       "importance": "bugfix"
     },
     {
       "title": "Minor update",
-      "contents": "<p>Minor updates and fixes</li></ul>",
+      "contents": "<p>Minor updates and fixes</p>",
       "date": "April 2026",
       "version": "5.1.2",
       "importance": "bugfix"
     },
     {
       "title": "Minor update",
-      "contents": "<p>WynnIris support for Fruma skyboxes</li></ul>",
+      "contents": "<p>WynnIris support for Fruma skyboxes</p>",
       "date": "April 2026",
       "version": "5.1.1",
       "importance": "bugfix"
@@ -44,7 +51,7 @@
     },
     {
       "title": "Minor update",
-      "contents": "<p>Minor updates and fixes</li></ul>",
+      "contents": "<p>Minor updates and fixes</p>",
       "date": "March 2026",
       "version": "5.0.1",
       "importance": "bugfix"
