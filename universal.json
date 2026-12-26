@@ -1539,23 +1539,6 @@
       ]
     },
     {
-      "id": "nopet",
-      "name": "Wynncraft Hide Pets",
-      "description": "Toggle pet visibilty",
-      "source": "modrinth",
-      "location": "wynncraft-hide-pets",
-      "version": "1.0.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "WYNNCRAFT",
-      "authors": [
-        {
-          "name": "xcyn",
-          "link": "https://modrinth.com/user/xcyn"
-        }
-      ]
-    },
-    {
       "id": "wynnvista",
       "name": "Wynn Vista",
       "description": "Distant Horizons render distance when outside the Wynncraft map",
