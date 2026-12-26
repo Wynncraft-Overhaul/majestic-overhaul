@@ -1,6 +1,6 @@
 # Majestic Overhaul — Modlist
 
-Modpack version: `5.2.2`  
+Modpack version: `5.3.0`  
 Minecraft version: `1.21.11`
 
 ## Mods
@@ -26,7 +26,7 @@ Minecraft version: `1.21.11`
 - Cull Leaves — `4.1.1.1+1.21.11-fabric`
 - Debugify — `1.21.11+1.0`
 - Distant Horizons — `2.4.5-b-1.21.11`
-- Dynamic Crosshair — `9.11+1.21.11-fabric`
+- Don't Surf Through Cutscenes! — `1.1.0`
 - Entity Culling — `1.9.4`
 - Entity Model Features — `3.0.10-fabric-1.21.11`
 - Entity Texture Features — `7.0.13-fabric-1.21.11`
@@ -93,9 +93,11 @@ Minecraft version: `1.21.11`
 - Wynn Vista — `2.2.2`
 - WynnAnimated — `1.0.0`
 - Wynncraft Dynamic Weather — `1.2.0-1.21.11`
-- Wynncraft Hide Pets — `1.0.0`
+- WynnExtras — `0.20.1`
+- Wynnilla Helper — `0.1.4`
 - WynnIris — `1.3.0+1.21.11-fabric`
-- Wynntils — `v4.2.21`
+- WynnPhoton — `0.11.0`
+- Wynntils — `v4.2.23`
 - YDM's Weapon Master — `fabric-1.21.11-4.4.4`
 - YetAnotherConfigfabricLib — `3.8.2+1.21.11-fabric`
 - Your Options Shall Be Respected — `0.1.2`
@@ -104,7 +106,7 @@ Minecraft version: `1.21.11`
 ## Shaders
 - BSL Shaders — `10.1.1`
 - Complementary Unbound — `r5.8.1`
-- Photon Shaders — `v1.3b`
+- Photon Shaders — `v1.4`
 
 ## Texture Packs
 - Clearer Water — `1.3`
@@ -113,6 +115,7 @@ Minecraft version: `1.21.11`
 - Gentler Weather Sounds — `2.1.0`
 - Wynncraft Fancy Professions Materials — `2.2.1`
 - Wynnic Fables & Legends -2- — `2.2.1_VCIT`
+- Wynnilla — `1.1.0`
 - Wynnphony: Orchestra — `1.0`
 
 ## Other (added files)
