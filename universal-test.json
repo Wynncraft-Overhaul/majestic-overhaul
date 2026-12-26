@@ -54,23 +54,6 @@
       ]
     },
     {
-      "id": "atmos",
-      "name": "Atmosfera",
-      "description": "ambient sound system with customizable, atmospheric sound",
-      "source": "modrinth",
-      "location": "atmosfera",
-      "version": "2.7.6+mc26.4",
-      "optional": true,
-      "default_enabled": false,
-      "category": "SOUND",
-      "authors": [
-        {
-          "name": "Fourmisain",
-          "link": "https://modrinth.com/user/Fourmisain"
-        }
-      ]
-    },
-    {
       "id": "architectury-api",
       "name": "Architectury API",
       "description": "An API for modern Minecraft architectures",
@@ -156,19 +139,19 @@
       ]
     },
     {
-      "id": "c2me-fabric",
-      "name": "C2ME",
-      "description": "Chunk loading optimization mod",
+      "id": "better-block-entities",
+      "name": "Better Block Entities",
+      "description": "Optimizes rendering of chests, signs, banners and other block entities",
       "source": "modrinth",
-      "location": "c2me-fabric",
-      "version": "0.4.2-alpha.0.159+26.4",
+      "location": "better-block-entities",
+      "version": "1.5.1+mc26.4",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
       "authors": [
         {
-          "name": "ishland",
-          "link": "https://modrinth.com/user/ishland"
+          "name": "cseden",
+          "link": "https://modrinth.com/user/cseden"
         }
       ]
     },
@@ -778,23 +761,6 @@
       ]
     },
     {
-      "id": "morechathistory",
-      "name": "More Chat History",
-      "description": "Increases chat history limit",
-      "source": "modrinth",
-      "location": "morechathistory",
-      "version": "2.0.0",
-      "optional": true,
-      "default_enabled": false,
-      "category": "MISC",
-      "authors": [
-        {
-          "name": "JackFred2",
-          "link": "https://modrinth.com/user/JackFred2"
-        }
-      ]
-    },
-    {
       "id": "moreculling",
       "name": "More Culling",
       "description": "Adds more culling optimizations",
@@ -914,6 +880,65 @@
           "name": "fzzyhmstrs",
           "link": "https://modrinth.com/user/fzzyhmstrs"
         }
+      ]
+    },
+    {
+      "id": "oneconfig",
+      "name": "OneConfig",
+      "description": "LIBRARY mod required by Polydium",
+      "source": "modrinth",
+      "location": "oneconfig",
+      "version": "1.13.0+26.4-fabric",
+      "optional": true,
+      "default_enabled": false,
+      "category": "LIBRARY",
+      "authors": [
+        {
+          "name": "Wyvest",
+          "link": "https://modrinth.com/user/Wyvest"
+        }
+      ],
+      "dependencies": [
+        "polycompose",
+        "fabric-language-kotlin"
+      ]
+    },
+    {
+      "id": "polycompose",
+      "name": "PolyCompose",
+      "description": "LIBRARY mod required by OneConfig",
+      "source": "modrinth",
+      "location": "polycompose",
+      "version": "3.3.0+26.4-fabric",
+      "optional": true,
+      "default_enabled": false,
+      "category": "LIBRARY",
+      "authors": [
+        {
+          "name": "Wyvest",
+          "link": "https://modrinth.com/user/Wyvest"
+        }
+      ]
+    },
+    {
+      "id": "polydium",
+      "name": "Polydium",
+      "description": "Client-side rendering optimizations that work alongside Sodium",
+      "source": "modrinth",
+      "location": "polydium",
+      "version": "1.5.1+26.4-fabric",
+      "optional": true,
+      "default_enabled": false,
+      "category": "OPTIMIZATION",
+      "authors": [
+        {
+          "name": "Wyvest",
+          "link": "https://modrinth.com/user/Wyvest"
+        }
+      ],
+      "dependencies": [
+        "oneconfig",
+        "fabric-language-kotlin"
       ]
     },
     {
@@ -1310,6 +1335,40 @@
         {
           "name": "wynntils",
           "link": "https://modrinth.com/organization/wynntils"
+        }
+      ]
+    },
+    {
+      "id": "wynnextras",
+      "name": "WynnExtras",
+      "description": "Bank overlay, profile viewer, crafting helper and raid features for Wynncraft",
+      "source": "modrinth",
+      "location": "wynnextras",
+      "version": "0.20.1-26.4-pre1",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "JulianH06",
+          "link": "https://modrinth.com/user/JulianH06"
+        }
+      ]
+    },
+    {
+      "id": "dont-surf-through-cutscenes",
+      "name": "Don't Surf Through Cutscenes",
+      "description": "Switches to first person during cutscenes and character select",
+      "source": "modrinth",
+      "location": "dont-surf-through-cutscenes",
+      "version": "1.1.0",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "quikjay",
+          "link": "https://modrinth.com/user/quikjay"
         }
       ]
     },
