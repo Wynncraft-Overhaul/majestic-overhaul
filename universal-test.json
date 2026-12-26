@@ -893,7 +893,7 @@
       "description": "Client-side rendering optimizations that work alongside Sodium",
       "source": "modrinth",
       "location": "polydium",
-      "version": "1.5.1+26.4-fabric",
+      "version": "1.5.2+26.4-fabric",
       "optional": true,
       "default_enabled": false,
       "category": "OPTIMIZATION",
@@ -1294,7 +1294,7 @@
       "description": "Quality of life features for Wynncraft",
       "source": "modrinth",
       "location": "wynntils",
-      "version": "v5.0.0-beta.5",
+      "version": "v5.0.0-beta.6",
       "optional": true,
       "default_enabled": false,
       "category": "WYNNCRAFT",
@@ -1319,6 +1319,23 @@
         {
           "name": "JulianH06",
           "link": "https://modrinth.com/user/JulianH06"
+        }
+      ]
+    },
+    {
+      "id": "wynncraft-spell-caster",
+      "name": "Wynncraft Spell Caster",
+      "description": "Configurable spell cast keybinds for Wynncraft",
+      "source": "modrinth",
+      "location": "wynncraft-spell-caster",
+      "version": "2.2.8+26.4",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "freder1k",
+          "link": "https://modrinth.com/user/freder1k"
         }
       ]
     },
@@ -1981,6 +1998,50 @@
           "wynntils",
           "playeranims"
         ]
+      },
+      {
+        "reason": "no 26.4 release yet (GitHub branch port/mc-26.4 in progress); 0.1.4 requires 1.21.11",
+        "id": "wynnillahelper",
+        "name": "Wynnilla Helper",
+        "description": "Sets up the Wynnilla info boxes in Wynntils automatically",
+        "source": "ddl",
+        "location": "https://github.com/DrBiznes/wynnillahelper/releases/download/v0.1.4/WynnillaHelper-0.1.4.jar",
+        "version": "0.1.4",
+        "optional": true,
+        "default_enabled": false,
+        "category": "WYNNCRAFT",
+        "authors": [
+          {
+            "name": "DrBiznes",
+            "link": "https://modrinth.com/user/DrBiznes"
+          }
+        ],
+        "dependencies": [
+          "wynntils",
+          "wynnilla"
+        ]
+      },
+      {
+        "reason": "no 26.4 release yet (GitHub branch port/mc-26.4 in progress); 0.11.0 requires 1.21.11",
+        "id": "wynnphoton",
+        "name": "WynnPhoton",
+        "description": "Patches Photon Shaders for Wynncraft",
+        "source": "ddl",
+        "location": "https://github.com/DrBiznes/wynn-photon/releases/download/v0.11.0/wynn-photon-0.11.0.jar",
+        "version": "0.11.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "SHADERS",
+        "authors": [
+          {
+            "name": "DrBiznes",
+            "link": "https://modrinth.com/user/DrBiznes"
+          }
+        ],
+        "dependencies": [
+          "iris",
+          "photon-shader"
+        ]
       }
     ],
     "resourcepacks": [
@@ -2095,6 +2156,27 @@
           "entitytexturefeatures",
           "entity-model-features"
         ]
+      },
+      {
+        "reason": "no 26.4 build on Modrinth (wynnilla)",
+        "id": "wynnilla",
+        "name": "Wynnilla",
+        "description": "Vanilla Wynncraft-style Wynntils infoboxes for all classes",
+        "source": "modrinth",
+        "location": "wynnilla",
+        "version": "1.1.0",
+        "optional": true,
+        "default_enabled": false,
+        "category": "TEXTUREPACKS",
+        "authors": [
+          {
+            "name": "pxlpkr",
+            "link": "https://modrinth.com/user/pxlpkr"
+          }
+        ],
+        "dependencies": [
+          "wynntils"
+        ]
       }
     ],
     "shaderpacks": [
@@ -2105,7 +2187,7 @@
         "description": "Beautiful shader with realistic clouds and weather",
         "source": "modrinth",
         "location": "photon-shader",
-        "version": "v1.3b",
+        "version": "v1.4",
         "optional": true,
         "default_enabled": false,
         "category": "SHADERS",
