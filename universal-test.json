@@ -343,23 +343,6 @@
       ]
     },
     {
-      "id": "dynamiccrosshair",
-      "name": "Dynamic Crosshair",
-      "description": "Makes the crosshair change based on what you're looking at",
-      "source": "modrinth",
-      "location": "dynamiccrosshair",
-      "version": "9.16+26.4-fabric",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "Crendgrim",
-          "link": "https://modrinth.com/user/Crendgrim"
-        }
-      ]
-    },
-    {
       "id": "entity-model-features",
       "name": "Entity Model Features",
       "description": "Adds features to entity models",
@@ -564,23 +547,6 @@
         {
           "name": "Fuzs",
           "link": "https://modrinth.com/user/Fuzs"
-        }
-      ]
-    },
-    {
-      "id": "immersive-hotbar",
-      "name": "Immersive Hotbar",
-      "description": "Adds animations to the hotbar to make it more immersive",
-      "source": "modrinth",
-      "location": "immersive-hotbar",
-      "version": "1.3.0-26.4",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "DerpDerpling",
-          "link": "https://modrinth.com/user/DerpDerpling"
         }
       ]
     },
@@ -889,8 +855,8 @@
       "source": "modrinth",
       "location": "oneconfig",
       "version": "1.13.0+26.4-fabric",
-      "optional": true,
-      "default_enabled": false,
+      "optional": false,
+      "default_enabled": true,
       "category": "LIBRARY",
       "authors": [
         {
@@ -910,8 +876,8 @@
       "source": "modrinth",
       "location": "polycompose",
       "version": "3.3.0+26.4-fabric",
-      "optional": true,
-      "default_enabled": false,
+      "optional": false,
+      "default_enabled": true,
       "category": "LIBRARY",
       "authors": [
         {
@@ -1209,8 +1175,8 @@
       "source": "ddl",
       "location": "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
       "version": "1.3.1+mc.26.x",
-      "optional": true,
-      "default_enabled": false,
+      "optional": false,
+      "default_enabled": true,
       "category": "LIBRARY",
       "authors": [
         {
