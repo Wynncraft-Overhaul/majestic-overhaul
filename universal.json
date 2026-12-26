@@ -411,23 +411,6 @@
       ]
     },
     {
-      "id": "dynamiccrosshair",
-      "name": "Dynamic Crosshair",
-      "description": "Makes the crosshair change based on what you're looking at",
-      "source": "modrinth",
-      "location": "dynamiccrosshair",
-      "version": "9.11+1.21.11-fabric",
-      "optional": true,
-      "default_enabled": false,
-      "category": "GUI",
-      "authors": [
-        {
-          "name": "Crendgrim",
-          "link": "https://modrinth.com/user/Crendgrim"
-        }
-      ]
-    },
-    {
       "id": "entity-model-features",
       "name": "Entity Model Features",
       "description": "Adds features to entity models",
