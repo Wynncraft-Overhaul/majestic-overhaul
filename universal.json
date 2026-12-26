@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "modpack_version": "5.2.2",
+  "modpack_version": "5.3.0",
   "minecraft_version": "1.21.11",
   "name": "Majestic Overhaul",
   "subtitle": "Universal Modpack",
@@ -12,14 +12,12 @@
   "category": "gameplay",
   "loader": {
     "type": "fabric",
-    "version": "0.19.3",
+    "version": "0.20.1",
     "minecraft_version": "1.21.11"
   },
-  
   "max_mem": 8128,
   "min_mem": 1024,
   "java_args": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M",
-  
   "mods": [
     {
       "id": "3dskinlayers",
@@ -55,7 +53,7 @@
         }
       ]
     },
-        {
+    {
       "id": "atmos",
       "name": "Atmosfera",
       "description": "ambient sound system with customizable, atmospheric sound",
@@ -497,7 +495,6 @@
         }
       ]
     },
-
     {
       "id": "euphoria-patches",
       "name": "Euphoria Patches",
@@ -655,7 +652,7 @@
         }
       ]
     },
-      {
+    {
       "id": "im-ui",
       "name": "Immersive UI",
       "description": "Enhance your gameplay experience with animated UI components",
@@ -672,7 +669,7 @@
         }
       ]
     },
-      {
+    {
       "id": "im-fast",
       "name": "ImmediatelyFast",
       "description": "Speed up immediate mode rendering in Minecraft",
@@ -689,7 +686,7 @@
         }
       ]
     },
-          {
+    {
       "id": "ixeris",
       "name": "Ixeris",
       "description": "Buffered raw input and threaded event polling",
@@ -722,7 +719,9 @@
           "link": "https://modrinth.com/user/LordGonner"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
     {
       "id": "krypton",
@@ -757,9 +756,11 @@
           "link": "https://modrinth.com/user/2No2Name"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
-      {
+    {
       "id": "chat-his",
       "name": "Longer Chat History",
       "description": "Makes chat history much longer",
@@ -963,7 +964,7 @@
         }
       ]
     },
-        {
+    {
       "id": "octo",
       "name": "OctoLib",
       "description": "Collection of shared code for OctoStudios' mods",
@@ -996,7 +997,9 @@
           "link": "https://modrinth.com/user/PigCart"
         }
       ],
-      "dependencies": ["yacl"]
+      "dependencies": [
+        "yacl"
+      ]
     },
     {
       "id": "particle-core",
@@ -1065,7 +1068,9 @@
           "link": "https://modrinth.com/user/FlashyReese"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
     {
       "id": "removehud",
@@ -1135,7 +1140,7 @@
         }
       ]
     },
-      {
+    {
       "id": "showskin",
       "name": "Show Me Your Skin",
       "description": "A mod to hide or customize armor rendering. ",
@@ -1152,7 +1157,7 @@
         }
       ]
     },
-      {
+    {
       "id": "spatial-gui",
       "name": "Spatial GUI",
       "description": "Inventory screens as a 3D plane",
@@ -1186,7 +1191,7 @@
         }
       ]
     },
-      {
+    {
       "id": "subtle-effects",
       "name": "Subtle Effects",
       "description": "Immersive particles and sounds",
@@ -1270,7 +1275,9 @@
           "link": "https://modrinth.com/user/FlashyReese"
         }
       ],
-      "dependencies": ["sodium"]
+      "dependencies": [
+        "sodium"
+      ]
     },
     {
       "id": "sound-physics-remastered",
@@ -1323,7 +1330,7 @@
         }
       ]
     },
-      {
+    {
       "id": "playeranims",
       "name": "PlayerAnimationLibrary",
       "description": "Player animation library mod",
@@ -1357,7 +1364,7 @@
         }
       ]
     },
-        {
+    {
       "id": "variants-cit",
       "name": "Video Tape",
       "description": "Supports CIT models in texturepacks",
@@ -1374,7 +1381,7 @@
         }
       ]
     },
-            {
+    {
       "id": "rsls",
       "name": "Raise Sound Limit Simplified",
       "description": "Raises the sound limit",
@@ -1482,7 +1489,7 @@
       "description": "Quality of life features for Wynncraft",
       "source": "modrinth",
       "location": "wynntils",
-      "version": "v4.2.21",
+      "version": "v4.2.23",
       "optional": true,
       "default_enabled": false,
       "category": "WYNNCRAFT",
@@ -1509,9 +1516,12 @@
           "link": "https://modrinth.com/user/quikjay"
         }
       ],
-     "dependencies": ["barriers-dont-block-rain", "particle-rain"]
+      "dependencies": [
+        "barriers-dont-block-rain",
+        "particle-rain"
+      ]
     },
-      {
+    {
       "id": "windy",
       "name": "Windy",
       "description": "Ambient wind particles",
@@ -1545,7 +1555,7 @@
         }
       ]
     },
-        {
+    {
       "id": "nopet",
       "name": "Wynncraft Hide Pets",
       "description": "Toggle pet visibilty",
@@ -1562,7 +1572,7 @@
         }
       ]
     },
-      {
+    {
       "id": "wynnvista",
       "name": "Wynn Vista",
       "description": "Distant Horizons render distance when outside the Wynncraft map",
@@ -1578,9 +1588,11 @@
           "link": "https://modrinth.com/user/DrBiznes"
         }
       ],
-     "dependencies": ["distanthorizons"]
+      "dependencies": [
+        "distanthorizons"
+      ]
     },
-          {
+    {
       "id": "wynnmounts",
       "name": "Wynn Mounts",
       "description": "Overlay to simplyfy mount training, feeding and breeding",
@@ -1613,7 +1625,86 @@
           "link": "https://www.curseforge.com/members/sweenuss/projects"
         }
       ],
-     "dependencies": ["wynntils", "playeranims"]
+      "dependencies": [
+        "wynntils",
+        "playeranims"
+      ]
+    },
+    {
+      "id": "wynnillahelper",
+      "name": "Wynnilla Helper",
+      "description": "Sets up the Wynnilla info boxes in Wynntils automatically",
+      "source": "ddl",
+      "location": "https://github.com/DrBiznes/wynnillahelper/releases/download/v0.1.4/WynnillaHelper-0.1.4.jar",
+      "version": "0.1.4",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "DrBiznes",
+          "link": "https://modrinth.com/user/DrBiznes"
+        }
+      ],
+      "dependencies": [
+        "wynntils",
+        "wynnilla"
+      ]
+    },
+    {
+      "id": "dont-surf-through-cutscenes",
+      "name": "Don't Surf Through Cutscenes!",
+      "description": "Switches to first person during cutscenes and character select",
+      "source": "ddl",
+      "location": "https://cdn.modrinth.com/data/K2w0kbik/versions/U5UssN4k/dont-surf-through-cutscenes-1.1.0.jar",
+      "version": "1.1.0",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "quikjay",
+          "link": "https://modrinth.com/user/quikjay"
+        }
+      ]
+    },
+    {
+      "id": "wynnextras",
+      "name": "WynnExtras",
+      "description": "Bank overlay, profile viewer, raid and crafting features",
+      "source": "modrinth",
+      "location": "wynnextras",
+      "version": "0.20.1",
+      "optional": true,
+      "default_enabled": false,
+      "category": "WYNNCRAFT",
+      "authors": [
+        {
+          "name": "JulianH06",
+          "link": "https://modrinth.com/user/JulianH06"
+        }
+      ]
+    },
+    {
+      "id": "wynnphoton",
+      "name": "WynnPhoton",
+      "description": "Patches Photon Shaders for Wynncraft",
+      "source": "ddl",
+      "location": "https://github.com/DrBiznes/wynn-photon/releases/download/v0.11.0/wynn-photon-0.11.0.jar",
+      "version": "0.11.0",
+      "optional": true,
+      "default_enabled": false,
+      "category": "SHADERS",
+      "authors": [
+        {
+          "name": "DrBiznes",
+          "link": "https://modrinth.com/user/DrBiznes"
+        }
+      ],
+      "dependencies": [
+        "iris",
+        "photon-shader"
+      ]
     },
     {
       "id": "yosbr",
@@ -1667,7 +1758,6 @@
       ]
     }
   ],
-  
   "resourcepacks": [
     {
       "id": "cubic-sun-moon",
@@ -1787,10 +1877,32 @@
           "link": "https://modrinth.com/user/TrasTick"
         }
       ],
-      "dependencies": ["entitytexturefeatures", "entity-model-features"]
+      "dependencies": [
+        "entitytexturefeatures",
+        "entity-model-features"
+      ]
+    },
+    {
+      "id": "wynnilla",
+      "name": "Wynnilla",
+      "description": "Vanilla Wynncraft-style Wynntils infoboxes for all classes",
+      "source": "modrinth",
+      "location": "wynnilla",
+      "version": "1.1.0",
+      "optional": true,
+      "default_enabled": false,
+      "category": "TEXTUREPACKS",
+      "authors": [
+        {
+          "name": "pxlpkr",
+          "link": "https://modrinth.com/user/pxlpkr"
+        }
+      ],
+      "dependencies": [
+        "wynntils"
+      ]
     }
   ],
-  
   "shaderpacks": [
     {
       "id": "complementary-unbound",
@@ -1808,9 +1920,11 @@
           "link": "https://modrinth.com/user/EminGT"
         }
       ],
-      "dependencies": ["iris"]
+      "dependencies": [
+        "iris"
+      ]
     },
-        {
+    {
       "id": "bsl",
       "name": "BSL Shaders",
       "description": "It's bright, colorful, and distinct.",
@@ -1826,7 +1940,9 @@
           "link": "https://modrinth.com/user/CaptTatsu"
         }
       ],
-      "dependencies": ["iris"]
+      "dependencies": [
+        "iris"
+      ]
     },
     {
       "id": "photon-shader",
@@ -1834,7 +1950,7 @@
       "description": "Beautiful shader with realistic clouds and weather",
       "source": "modrinth",
       "location": "photon-shader",
-      "version": "v1.3b",
+      "version": "v1.4",
       "optional": true,
       "default_enabled": false,
       "category": "SHADERS",
@@ -1844,10 +1960,11 @@
           "link": "https://modrinth.com/user/sixthsurge"
         }
       ],
-      "dependencies": ["iris"]
-    } 
+      "dependencies": [
+        "iris"
+      ]
+    }
   ],
-
   "include": [
     {
       "id": "config",
@@ -1862,7 +1979,7 @@
       "ignore_update": true,
       "category": "OPTIONS"
     },
-      {
+    {
       "id": "data",
       "name": "ServerData",
       "description": "Server preset",
@@ -1899,22 +2016,11 @@
       "can_reset": true,
       "default_enabled": false,
       "category": "SHADERS",
-      "dependencies": ["complementary-unbound"]
+      "dependencies": [
+        "complementary-unbound"
+      ]
     },
-        {
-      "id": "photon-settings",
-      "name": "Photon Settings",
-      "description": "Shader settings for Photon shaders",
-      "source": "github",
-      "location": "shaderpacks/main.zip.txt",
-      "version": "1.0",
-      "optional": true,
-      "can_reset": true,
-      "default_enabled": false,
-      "category": "SHADERS",
-      "dependencies": ["photon-shader"]
-    },
-      {
+    {
       "id": "euphoria-settings",
       "name": "Euphoria Settings",
       "description": "Shader settings for Euphoria Patches",
@@ -1925,52 +2031,60 @@
       "can_reset": true,
       "default_enabled": false,
       "category": "SHADERS",
-      "dependencies": ["complementary-unbound", "euphoria-patches"] 
-    }
-  ],
-  
-  "remote_include": [
-        {
-          "id": "distant-horizons-data",
-          "name": "Distant Horizons Server Data",
-          "description": "Pre-generated LOD data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/uxxdd9r0m8b41h6lav2pa/Wynncraft.zip?rlkey=znyfiine70xd5aov962xoyuxt&st=jor3zj3f&dl=1",
-          "path": "Distant_Horizons_server_data",
-          "version": "2.1",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["distanthorizons"]
-        },
-        {
-          "id": "bobby-folder",
-          "name": "Bobby World Data",
-          "description": "Bobby data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/psrtij436wy89e8aan0uw/olinus.wynncraft.com.zip?rlkey=b7jegbhe07y1t7bgdtx43n3ij&st=4t56l374&dl=1",
-          "path": ".bobby",
-          "version": "3.0",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["bobby"]
-        },
-        {
-          "id": "voxy-data",
-          "name": "Voxy Server Data",
-          "description": "Pre-generated LOD data for Wynncraft",
-          "source": "ddl",
-          "location": "https://www.dropbox.com/scl/fi/pq724hbybxq5x7za3dy63/saves.zip?rlkey=hvv0qfqvqj27ruj2kisddfegp&st=6sgvwra3&dl=1",
-          "path": ".voxy",
-          "version": "1.0",
-          "optional": true,
-          "default_enabled": false,
-          "can_reset": true,
-          "category": "RENDER DISTANCE",
-          "dependencies": ["voxy"]
-        }
+      "dependencies": [
+        "complementary-unbound",
+        "euphoria-patches"
       ]
     }
+  ],
+  "remote_include": [
+    {
+      "id": "distant-horizons-data",
+      "name": "Distant Horizons Server Data",
+      "description": "Pre-generated LOD data for Wynncraft",
+      "source": "ddl",
+      "location": "https://www.dropbox.com/scl/fi/uxxdd9r0m8b41h6lav2pa/Wynncraft.zip?rlkey=znyfiine70xd5aov962xoyuxt&st=jor3zj3f&dl=1",
+      "path": "Distant_Horizons_server_data",
+      "version": "2.1",
+      "optional": true,
+      "default_enabled": false,
+      "can_reset": true,
+      "category": "RENDER DISTANCE",
+      "dependencies": [
+        "distanthorizons"
+      ]
+    },
+    {
+      "id": "bobby-folder",
+      "name": "Bobby World Data",
+      "description": "Bobby data for Wynncraft",
+      "source": "ddl",
+      "location": "https://www.dropbox.com/scl/fi/psrtij436wy89e8aan0uw/olinus.wynncraft.com.zip?rlkey=b7jegbhe07y1t7bgdtx43n3ij&st=4t56l374&dl=1",
+      "path": ".bobby",
+      "version": "3.0",
+      "optional": true,
+      "default_enabled": false,
+      "can_reset": true,
+      "category": "RENDER DISTANCE",
+      "dependencies": [
+        "bobby"
+      ]
+    },
+    {
+      "id": "voxy-data",
+      "name": "Voxy Server Data",
+      "description": "Pre-generated LOD data for Wynncraft",
+      "source": "ddl",
+      "location": "https://www.dropbox.com/scl/fi/pq724hbybxq5x7za3dy63/saves.zip?rlkey=hvv0qfqvqj27ruj2kisddfegp&st=6sgvwra3&dl=1",
+      "path": ".voxy",
+      "version": "1.0",
+      "optional": true,
+      "default_enabled": false,
+      "can_reset": true,
+      "category": "RENDER DISTANCE",
+      "dependencies": [
+        "voxy"
+      ]
+    }
+  ]
+}
