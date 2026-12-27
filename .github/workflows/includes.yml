@@ -1,0 +1,43 @@
+name: Zip include folders
+
+# Folders the manifests include (like config/) are zipped and attached to the
+# "includes" release. The installer downloads that one zip instead of asking
+# GitHub for every file in the folder, which GitHub rate-limits.
+# If a manifest starts including another folder, add it to "paths" below.
+
+on:
+  push:
+    branches: [ immersive ]
+    paths:
+      - "universal.json"
+      - "universal-test.json"
+      - "config/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: includes-zip
+  # Queue runs: cancelling one mid-upload could leave a zip missing
+  cancel-in-progress: false
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Zip folders included by the manifests
+        run: python3 scripts/zip_includes.py dist
+
+      - name: Upload to the "includes" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view includes >/dev/null 2>&1 || gh release create includes \
+            --title "Installer includes" \
+            --notes "Zipped include folders for the installer. Updated automatically by the 'Zip include folders' workflow." \
+            --latest=false
+          gh release upload includes dist/*.zip --clobber
