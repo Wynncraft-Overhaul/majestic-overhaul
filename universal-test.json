@@ -1480,6 +1480,26 @@
           "link": "https://modrinth.com/user/VesMaybeVesper"
         }
       ]
+    },
+    {
+      "id": "wynnilla",
+      "name": "Wynnilla",
+      "description": "Vanilla Wynncraft-style Wynntils infoboxes for all classes",
+      "source": "modrinth",
+      "location": "wynnilla",
+      "version": "1.1.0",
+      "optional": true,
+      "default_enabled": false,
+      "category": "TEXTUREPACKS",
+      "authors": [
+        {
+          "name": "pxlpkr",
+          "link": "https://modrinth.com/user/pxlpkr"
+        }
+      ],
+      "dependencies": [
+        "wynntils"
+      ]
     }
   ],
   "shaderpacks": [
@@ -1517,6 +1537,26 @@
         {
           "name": "CaptTatsu",
           "link": "https://modrinth.com/user/CaptTatsu"
+        }
+      ],
+      "dependencies": [
+        "iris"
+      ]
+    },
+    {
+      "id": "photon-shader",
+      "name": "Photon Shaders",
+      "description": "Beautiful shader with realistic clouds and weather",
+      "source": "modrinth",
+      "location": "photon-shader",
+      "version": "v1.4",
+      "optional": true,
+      "default_enabled": false,
+      "category": "SHADERS",
+      "authors": [
+        {
+          "name": "sixthsurge",
+          "link": "https://modrinth.com/user/sixthsurge"
         }
       ],
       "dependencies": [
@@ -2155,50 +2195,6 @@
         "dependencies": [
           "entitytexturefeatures",
           "entity-model-features"
-        ]
-      },
-      {
-        "reason": "no 26.4 build on Modrinth (wynnilla)",
-        "id": "wynnilla",
-        "name": "Wynnilla",
-        "description": "Vanilla Wynncraft-style Wynntils infoboxes for all classes",
-        "source": "modrinth",
-        "location": "wynnilla",
-        "version": "1.1.0",
-        "optional": true,
-        "default_enabled": false,
-        "category": "TEXTUREPACKS",
-        "authors": [
-          {
-            "name": "pxlpkr",
-            "link": "https://modrinth.com/user/pxlpkr"
-          }
-        ],
-        "dependencies": [
-          "wynntils"
-        ]
-      }
-    ],
-    "shaderpacks": [
-      {
-        "reason": "no 26.4 build on Modrinth (photon-shader)",
-        "id": "photon-shader",
-        "name": "Photon Shaders",
-        "description": "Beautiful shader with realistic clouds and weather",
-        "source": "modrinth",
-        "location": "photon-shader",
-        "version": "v1.4",
-        "optional": true,
-        "default_enabled": false,
-        "category": "SHADERS",
-        "authors": [
-          {
-            "name": "sixthsurge",
-            "link": "https://modrinth.com/user/sixthsurge"
-          }
-        ],
-        "dependencies": [
-          "iris"
         ]
       }
     ],
