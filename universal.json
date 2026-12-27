@@ -918,7 +918,7 @@
       "name": "Notifier",
       "description": "Adds notification system",
       "source": "ddl",
-      "location": "https://github.com/Wynncraft-Overhaul/notifier/releases/download/1.2.0-1.21.11/notifier-1.2.0-1.21.11.jar",
+      "location": "https://github.com/Wynncraft-Overhaul/notifier/releases/download/1.2.1-1.21.11/notifier-1.2.1-1.21.11.jar",
       "version": "1.2.0-1.21",
       "optional": false,
       "default_enabled": true,
