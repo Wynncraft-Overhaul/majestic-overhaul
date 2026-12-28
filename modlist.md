@@ -26,7 +26,7 @@ Minecraft version: `1.21.11`
 - Cull Leaves — `4.1.1.1+1.21.11-fabric`
 - Debugify — `1.21.11+1.0`
 - Distant Horizons — `2.4.5-b-1.21.11`
-- Don't Surf Through Cutscenes! — `1.1.0`
+- Don't Surf Through Cutscenes! — `1.0.0`
 - Entity Culling — `1.9.4`
 - Entity Model Features — `3.0.10-fabric-1.21.11`
 - Entity Texture Features — `7.0.13-fabric-1.21.11`
